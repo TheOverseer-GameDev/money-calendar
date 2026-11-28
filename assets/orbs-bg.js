@@ -23,7 +23,7 @@
   var CORRECT = 0.8;
   var TAU = Math.PI * 2;
   var RIM_PTS = 28;
-  var MAX_ORBS = 18;
+  var MAX_ORBS = 10;
   var MIN_R_CSS = 14;
   var MERGE_SPEED = 5.5;
   var SPLIT_SPEED = 11;
@@ -35,20 +35,13 @@
     cyan: { r: 47, g: 184, b: 255 }
   };
   var SPECS = [
-    { x: 0.10, y: 0.12, rf: 0.42, c: "violet" },
-    { x: 0.86, y: 0.16, rf: 0.22, c: "cyan" },
-    { x: 0.62, y: 0.08, rf: 0.11, c: "indigo" },
-    { x: 0.48, y: 0.22, rf: 0.16, c: "indigo" },
-    { x: 0.28, y: 0.30, rf: 0.10, c: "cyan" },
-    { x: 0.90, y: 0.38, rf: 0.13, c: "violet" },
-    { x: 0.08, y: 0.48, rf: 0.20, c: "cyan" },
-    { x: 0.42, y: 0.46, rf: 0.18, c: "violet" },
-    { x: 0.72, y: 0.52, rf: 0.09, c: "indigo" },
-    { x: 0.92, y: 0.64, rf: 0.15, c: "indigo" },
-    { x: 0.22, y: 0.70, rf: 0.12, c: "violet" },
-    { x: 0.58, y: 0.78, rf: 0.34, c: "violet" },
-    { x: 0.08, y: 0.88, rf: 0.08, c: "cyan" },
-    { x: 0.80, y: 0.90, rf: 0.14, c: "cyan" }
+    { x: 0.10, y: 0.10, rf: 0.30, c: "violet" },
+    { x: 0.88, y: 0.18, rf: 0.17, c: "cyan" },
+    { x: 0.50, y: 0.34, rf: 0.11, c: "indigo" },
+    { x: 0.10, y: 0.52, rf: 0.15, c: "cyan" },
+    { x: 0.86, y: 0.62, rf: 0.12, c: "indigo" },
+    { x: 0.55, y: 0.82, rf: 0.24, c: "violet" },
+    { x: 0.12, y: 0.90, rf: 0.08, c: "cyan" }
   ];
 
   var PROF_N = 300;
