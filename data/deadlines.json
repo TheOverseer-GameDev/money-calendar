@@ -1,0 +1,196 @@
+{
+ "site": "Canada Money Calendar",
+ "generated": "2026-11-20",
+ "license_note": "Underlying data from Government of Canada sources is under the Open Government Licence - Canada; others as noted per source.",
+ "fields": "Each record: source_name, source_url, status (verified|check|unverified), last_checked (ISO date).",
+ "deadlines": [
+  {
+   "date": "2026-12-09",
+   "title": "Bank of Canada rate decision",
+   "kind": "rate",
+   "detail": "Interest rate announcement, 9:45 a.m. ET.",
+   "source_name": "Bank of Canada",
+   "source_url": "https://www.bankofcanada.ca/core-functions/monetary-policy/key-interest-rate/",
+   "status": "verified",
+   "last_checked": "2026-11-20",
+   "auto": true
+  },
+  {
+   "date": "2026-12-15",
+   "title": "Quarterly tax instalment",
+   "kind": "tax",
+   "detail": "For people who pay tax by instalments. CRA lists the 2026 due dates as March 15, June 15, September 15 and December 15. Farmers and fishers have a single instalment due December 31.",
+   "source_name": "Canada Revenue Agency (payment due dates for required tax instalments)",
+   "source_url": "https://www.canada.ca/en/revenue-agency/services/payments/payments-cra/individual-payments/income-tax-instalments/due-dates.html",
+   "status": "verified",
+   "last_checked": "2026-11-20",
+   "auto": false
+  },
+  {
+   "date": "2027-01-27",
+   "title": "Bank of Canada rate decision",
+   "kind": "rate",
+   "detail": "Scheduled interest rate announcement.",
+   "source_name": "Bank of Canada",
+   "source_url": "https://www.bankofcanada.ca/core-functions/monetary-policy/key-interest-rate/",
+   "status": "verified",
+   "last_checked": "2026-11-20",
+   "auto": true
+  },
+  {
+   "date": "2027-02-28",
+   "title": "T4 / T4A slips due (employers)",
+   "kind": "tax",
+   "detail": "Payroll information returns are due by the last day of February.",
+   "source_name": "Canada Revenue Agency",
+   "source_url": "https://www.canada.ca/en/services/taxes/resources-for-small-and-medium-businesses/2026-tax-deadlines-canadian-businesses-self-employed-individuals.html",
+   "status": "verified",
+   "last_checked": "2026-11-20",
+   "auto": false
+  },
+  {
+   "date": "2027-03-01",
+   "title": "RRSP contribution deadline (2026 tax year)",
+   "kind": "tax",
+   "detail": "Last day to contribute and deduct on your 2026 return.",
+   "source_name": "Canada Revenue Agency",
+   "source_url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/rrsps-related-plans/important-dates-rrsp-rrif-rdsp.html",
+   "status": "verified",
+   "last_checked": "2026-11-20",
+   "auto": false
+  },
+  {
+   "date": "2027-03-03",
+   "title": "Bank of Canada rate decision",
+   "kind": "rate",
+   "detail": "Scheduled interest rate announcement.",
+   "source_name": "Bank of Canada",
+   "source_url": "https://www.bankofcanada.ca/core-functions/monetary-policy/key-interest-rate/",
+   "status": "verified",
+   "last_checked": "2026-11-20",
+   "auto": true
+  },
+  {
+   "date": "2027-03-15",
+   "title": "Quarterly tax instalment",
+   "kind": "tax",
+   "detail": "First 2027 instalment for people who pay by instalments.",
+   "source_name": "Canada Revenue Agency",
+   "source_url": "https://www.canada.ca/en/services/taxes/resources-for-small-and-medium-businesses/2026-tax-deadlines-canadian-businesses-self-employed-individuals.html",
+   "status": "verified",
+   "last_checked": "2026-11-20",
+   "auto": false
+  },
+  {
+   "date": "2027-04-28",
+   "title": "Bank of Canada rate decision",
+   "kind": "rate",
+   "detail": "Scheduled interest rate announcement.",
+   "source_name": "Bank of Canada",
+   "source_url": "https://www.bankofcanada.ca/core-functions/monetary-policy/key-interest-rate/",
+   "status": "verified",
+   "last_checked": "2026-11-20",
+   "auto": true
+  },
+  {
+   "date": "2027-04-30",
+   "title": "File & pay your 2026 taxes",
+   "kind": "tax",
+   "big": true,
+   "detail": "Filing deadline for most people, and the payment deadline for everyone, including self-employed people.",
+   "source_name": "Canada Revenue Agency",
+   "source_url": "https://www.canada.ca/en/services/taxes/resources-for-small-and-medium-businesses/2026-tax-deadlines-canadian-businesses-self-employed-individuals.html",
+   "status": "verified",
+   "last_checked": "2026-11-20",
+   "auto": false
+  },
+  {
+   "date": "2027-06-02",
+   "title": "Bank of Canada rate decision",
+   "kind": "rate",
+   "detail": "Scheduled interest rate announcement.",
+   "source_name": "Bank of Canada",
+   "source_url": "https://www.bankofcanada.ca/core-functions/monetary-policy/key-interest-rate/",
+   "status": "verified",
+   "last_checked": "2026-11-20",
+   "auto": true
+  },
+  {
+   "date": "2027-06-15",
+   "title": "Self-employed filing deadline",
+   "kind": "tax",
+   "detail": "Filing deadline if you or your spouse ran a business in 2026. Any balance was still due April 30. Also the second 2027 instalment.",
+   "source_name": "Canada Revenue Agency",
+   "source_url": "https://www.canada.ca/en/services/taxes/resources-for-small-and-medium-businesses/2026-tax-deadlines-canadian-businesses-self-employed-individuals.html",
+   "status": "verified",
+   "last_checked": "2026-11-20",
+   "auto": false
+  },
+  {
+   "date": "2027-07-21",
+   "title": "Bank of Canada rate decision",
+   "kind": "rate",
+   "detail": "Scheduled interest rate announcement.",
+   "source_name": "Bank of Canada",
+   "source_url": "https://www.bankofcanada.ca/core-functions/monetary-policy/key-interest-rate/",
+   "status": "verified",
+   "last_checked": "2026-11-20",
+   "auto": true
+  },
+  {
+   "date": "2027-09-08",
+   "title": "Bank of Canada rate decision",
+   "kind": "rate",
+   "detail": "Scheduled interest rate announcement.",
+   "source_name": "Bank of Canada",
+   "source_url": "https://www.bankofcanada.ca/core-functions/monetary-policy/key-interest-rate/",
+   "status": "verified",
+   "last_checked": "2026-11-20",
+   "auto": true
+  },
+  {
+   "date": "2027-09-15",
+   "title": "Quarterly tax instalment",
+   "kind": "tax",
+   "detail": "Third 2027 instalment.",
+   "source_name": "Canada Revenue Agency",
+   "source_url": "https://www.canada.ca/en/services/taxes/resources-for-small-and-medium-businesses/2026-tax-deadlines-canadian-businesses-self-employed-individuals.html",
+   "status": "verified",
+   "last_checked": "2026-11-20",
+   "auto": false
+  },
+  {
+   "date": "2027-10-27",
+   "title": "Bank of Canada rate decision",
+   "kind": "rate",
+   "detail": "Scheduled interest rate announcement.",
+   "source_name": "Bank of Canada",
+   "source_url": "https://www.bankofcanada.ca/core-functions/monetary-policy/key-interest-rate/",
+   "status": "verified",
+   "last_checked": "2026-11-20",
+   "auto": true
+  },
+  {
+   "date": "2027-12-08",
+   "title": "Bank of Canada rate decision",
+   "kind": "rate",
+   "detail": "Scheduled interest rate announcement.",
+   "source_name": "Bank of Canada",
+   "source_url": "https://www.bankofcanada.ca/core-functions/monetary-policy/key-interest-rate/",
+   "status": "verified",
+   "last_checked": "2026-11-20",
+   "auto": true
+  },
+  {
+   "date": "2027-12-15",
+   "title": "Quarterly tax instalment",
+   "kind": "tax",
+   "detail": "Fourth 2027 instalment.",
+   "source_name": "Canada Revenue Agency",
+   "source_url": "https://www.canada.ca/en/services/taxes/resources-for-small-and-medium-businesses/2026-tax-deadlines-canadian-businesses-self-employed-individuals.html",
+   "status": "verified",
+   "last_checked": "2026-11-20",
+   "auto": false
+  }
+ ]
+}

@@ -1,0 +1,529 @@
+{
+ "site": "Canada Money Calendar",
+ "generated": "2026-11-20",
+ "license_note": "Underlying data from Government of Canada sources is under the Open Government Licence - Canada; others as noted per source.",
+ "fields": "Each record: source_name, source_url, status (verified|check|unverified), last_checked (ISO date).",
+ "income_tax": {
+  "year": 2026,
+  "federal": {
+   "brackets": [
+    {
+     "from": 0,
+     "rate": 14
+    },
+    {
+     "from": 58523,
+     "rate": 20.5
+    },
+    {
+     "from": 117045,
+     "rate": 26
+    },
+    {
+     "from": 181440,
+     "rate": 29
+    },
+    {
+     "from": 258482,
+     "rate": 33
+    }
+   ],
+   "source_name": "Canada Revenue Agency",
+   "source_url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+   "status": "verified",
+   "last_checked": "2026-11-20",
+   "auto": false
+  },
+  "provinces": {
+   "AB": {
+    "name": "Alberta",
+    "brackets": [
+     {
+      "from": 0,
+      "rate": 8
+     },
+     {
+      "from": 61200,
+      "rate": 10
+     },
+     {
+      "from": 154259,
+      "rate": 12
+     },
+     {
+      "from": 185111,
+      "rate": 13
+     },
+     {
+      "from": 246813,
+      "rate": 14
+     },
+     {
+      "from": 370220,
+      "rate": 15
+     }
+    ],
+    "source_name": "Canada Revenue Agency",
+    "source_url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+    "status": "verified",
+    "last_checked": "2026-11-20",
+    "auto": false
+   },
+   "BC": {
+    "name": "British Columbia",
+    "brackets": [
+     {
+      "from": 0,
+      "rate": 5.6
+     },
+     {
+      "from": 50363,
+      "rate": 7.7
+     },
+     {
+      "from": 100728,
+      "rate": 10.5
+     },
+     {
+      "from": 115648,
+      "rate": 12.29
+     },
+     {
+      "from": 140430,
+      "rate": 14.7
+     },
+     {
+      "from": 190405,
+      "rate": 16.8
+     },
+     {
+      "from": 265545,
+      "rate": 20.5
+     }
+    ],
+    "source_name": "Canada Revenue Agency",
+    "source_url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+    "status": "verified",
+    "last_checked": "2026-11-20",
+    "auto": false
+   },
+   "MB": {
+    "name": "Manitoba",
+    "brackets": [
+     {
+      "from": 0,
+      "rate": 10.8
+     },
+     {
+      "from": 47564,
+      "rate": 12.75
+     },
+     {
+      "from": 101200,
+      "rate": 17.4
+     }
+    ],
+    "source_name": "Canada Revenue Agency",
+    "source_url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+    "status": "verified",
+    "last_checked": "2026-11-20",
+    "auto": false
+   },
+   "NB": {
+    "name": "New Brunswick",
+    "brackets": [
+     {
+      "from": 0,
+      "rate": 9.4
+     },
+     {
+      "from": 52333,
+      "rate": 14
+     },
+     {
+      "from": 104666,
+      "rate": 16
+     },
+     {
+      "from": 193861,
+      "rate": 19.5
+     }
+    ],
+    "source_name": "Canada Revenue Agency",
+    "source_url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+    "status": "verified",
+    "last_checked": "2026-11-20",
+    "auto": false
+   },
+   "NL": {
+    "name": "Newfoundland and Labrador",
+    "brackets": [
+     {
+      "from": 0,
+      "rate": 8.7
+     },
+     {
+      "from": 44678,
+      "rate": 14.5
+     },
+     {
+      "from": 89354,
+      "rate": 15.8
+     },
+     {
+      "from": 159528,
+      "rate": 17.8
+     },
+     {
+      "from": 223340,
+      "rate": 19.8
+     },
+     {
+      "from": 285319,
+      "rate": 20.8
+     },
+     {
+      "from": 570638,
+      "rate": 21.3
+     },
+     {
+      "from": 1141275,
+      "rate": 21.8
+     }
+    ],
+    "source_name": "Canada Revenue Agency",
+    "source_url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+    "status": "verified",
+    "last_checked": "2026-11-20",
+    "auto": false
+   },
+   "NS": {
+    "name": "Nova Scotia",
+    "brackets": [
+     {
+      "from": 0,
+      "rate": 8.79
+     },
+     {
+      "from": 30995,
+      "rate": 14.95
+     },
+     {
+      "from": 61991,
+      "rate": 16.67
+     },
+     {
+      "from": 97417,
+      "rate": 17.5
+     },
+     {
+      "from": 157124,
+      "rate": 21
+     }
+    ],
+    "source_name": "Canada Revenue Agency",
+    "source_url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+    "status": "verified",
+    "last_checked": "2026-11-20",
+    "auto": false
+   },
+   "NT": {
+    "name": "Northwest Territories",
+    "brackets": [
+     {
+      "from": 0,
+      "rate": 5.9
+     },
+     {
+      "from": 53003,
+      "rate": 8.6
+     },
+     {
+      "from": 106009,
+      "rate": 12.2
+     },
+     {
+      "from": 172346,
+      "rate": 14.05
+     }
+    ],
+    "source_name": "Canada Revenue Agency",
+    "source_url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+    "status": "verified",
+    "last_checked": "2026-11-20",
+    "auto": false
+   },
+   "NU": {
+    "name": "Nunavut",
+    "brackets": [
+     {
+      "from": 0,
+      "rate": 4
+     },
+     {
+      "from": 55801,
+      "rate": 7
+     },
+     {
+      "from": 111602,
+      "rate": 9
+     },
+     {
+      "from": 181439,
+      "rate": 11.5
+     }
+    ],
+    "source_name": "Canada Revenue Agency",
+    "source_url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+    "status": "verified",
+    "last_checked": "2026-11-20",
+    "auto": false
+   },
+   "ON": {
+    "name": "Ontario",
+    "brackets": [
+     {
+      "from": 0,
+      "rate": 5.05
+     },
+     {
+      "from": 53891,
+      "rate": 9.15
+     },
+     {
+      "from": 107785,
+      "rate": 11.16
+     },
+     {
+      "from": 150000,
+      "rate": 12.16
+     },
+     {
+      "from": 220000,
+      "rate": 13.16
+     }
+    ],
+    "source_name": "Canada Revenue Agency",
+    "source_url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+    "status": "verified",
+    "last_checked": "2026-11-20",
+    "auto": false,
+    "note_extra": "Ontario also charges a surtax and health premium, which aren't shown here."
+   },
+   "PE": {
+    "name": "Prince Edward Island",
+    "brackets": [
+     {
+      "from": 0,
+      "rate": 9.5
+     },
+     {
+      "from": 33928,
+      "rate": 13.47
+     },
+     {
+      "from": 65820,
+      "rate": 16.6
+     },
+     {
+      "from": 106890,
+      "rate": 17.62
+     },
+     {
+      "from": 142520,
+      "rate": 19
+     },
+     {
+      "from": 200000,
+      "rate": 20
+     }
+    ],
+    "source_name": "Canada Revenue Agency",
+    "source_url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+    "status": "verified",
+    "last_checked": "2026-11-20",
+    "auto": false
+   },
+   "QC": {
+    "name": "Quebec",
+    "brackets": [
+     {
+      "from": 0,
+      "rate": 14
+     },
+     {
+      "from": 54345,
+      "rate": 19
+     },
+     {
+      "from": 108680,
+      "rate": 24
+     },
+     {
+      "from": 132245,
+      "rate": 25.75
+     }
+    ],
+    "source_name": "Revenu Québec",
+    "source_url": "https://www.revenuquebec.ca/en/citizens/income-tax-return/completing-your-income-tax-return/income-tax-rates/",
+    "status": "verified",
+    "last_checked": "2026-11-20",
+    "auto": false,
+    "note_extra": "Quebec residents also get a 16.5% abatement of basic federal tax."
+   },
+   "SK": {
+    "name": "Saskatchewan",
+    "brackets": [
+     {
+      "from": 0,
+      "rate": 10.5
+     },
+     {
+      "from": 54532,
+      "rate": 12.5
+     },
+     {
+      "from": 155805,
+      "rate": 14.5
+     }
+    ],
+    "source_name": "Canada Revenue Agency (current-year tax rates and income brackets, 2026)",
+    "source_url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+    "status": "verified",
+    "last_checked": "2026-11-20",
+    "auto": false
+   },
+   "YT": {
+    "name": "Yukon",
+    "brackets": [
+     {
+      "from": 0,
+      "rate": 6.4
+     },
+     {
+      "from": 58523,
+      "rate": 9
+     },
+     {
+      "from": 117045,
+      "rate": 10.9
+     },
+     {
+      "from": 181440,
+      "rate": 12.8
+     },
+     {
+      "from": 500000,
+      "rate": 15
+     }
+    ],
+    "source_name": "Canada Revenue Agency (current-year tax rates and income brackets, 2026)",
+    "source_url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+    "status": "verified",
+    "last_checked": "2026-11-20",
+    "auto": false
+   }
+  }
+ },
+ "sales_tax": {
+  "rows": [
+   {
+    "code": "AB",
+    "name": "Alberta",
+    "type": "GST",
+    "gst_hst": 5,
+    "pst": 0
+   },
+   {
+    "code": "BC",
+    "name": "British Columbia",
+    "type": "GST + PST",
+    "gst_hst": 5,
+    "pst": 7
+   },
+   {
+    "code": "MB",
+    "name": "Manitoba",
+    "type": "GST + RST",
+    "gst_hst": 5,
+    "pst": 7
+   },
+   {
+    "code": "NB",
+    "name": "New Brunswick",
+    "type": "HST",
+    "gst_hst": 15,
+    "pst": 0
+   },
+   {
+    "code": "NL",
+    "name": "Newfoundland and Labrador",
+    "type": "HST",
+    "gst_hst": 15,
+    "pst": 0
+   },
+   {
+    "code": "NT",
+    "name": "Northwest Territories",
+    "type": "GST",
+    "gst_hst": 5,
+    "pst": 0
+   },
+   {
+    "code": "NS",
+    "name": "Nova Scotia",
+    "type": "HST",
+    "gst_hst": 14,
+    "pst": 0,
+    "flag": "Dropped from 15% on April 1, 2025"
+   },
+   {
+    "code": "NU",
+    "name": "Nunavut",
+    "type": "GST",
+    "gst_hst": 5,
+    "pst": 0
+   },
+   {
+    "code": "ON",
+    "name": "Ontario",
+    "type": "HST",
+    "gst_hst": 13,
+    "pst": 0
+   },
+   {
+    "code": "PE",
+    "name": "Prince Edward Island",
+    "type": "HST",
+    "gst_hst": 15,
+    "pst": 0
+   },
+   {
+    "code": "QC",
+    "name": "Quebec",
+    "type": "GST + QST",
+    "gst_hst": 5,
+    "pst": 9.975
+   },
+   {
+    "code": "SK",
+    "name": "Saskatchewan",
+    "type": "GST + PST",
+    "gst_hst": 5,
+    "pst": 6
+   },
+   {
+    "code": "YT",
+    "name": "Yukon",
+    "type": "GST",
+    "gst_hst": 5,
+    "pst": 0
+   }
+  ],
+  "source_name": "Canada Revenue Agency",
+  "source_url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/gst-hst-businesses/charge-collect-which-rate/calculator.html",
+  "status": "verified",
+  "last_checked": "2026-11-20",
+  "auto": false
+ }
+}

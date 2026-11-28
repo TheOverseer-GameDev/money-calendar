@@ -1,0 +1,267 @@
+{
+ "site": "Canada Money Calendar",
+ "generated": "2026-11-20",
+ "license_note": "Underlying data from Government of Canada sources is under the Open Government Licence - Canada; others as noted per source.",
+ "fields": "Each record: source_name, source_url, status (verified|check|unverified), last_checked (ISO date).",
+ "rates": {
+  "policy": {
+   "value": 2.5,
+   "as_of": "2026-11-19",
+   "series": "V39079",
+   "label": "Bank of Canada policy rate",
+   "history": [
+    [
+     "2024-10-11",
+     4.25
+    ],
+    [
+     "2024-10-15",
+     4.25
+    ],
+    [
+     "2024-10-24",
+     3.75
+    ],
+    [
+     "2024-11-01",
+     3.75
+    ],
+    [
+     "2024-11-15",
+     3.75
+    ],
+    [
+     "2024-12-12",
+     3.25
+    ],
+    [
+     "2025-01-01",
+     3.25
+    ],
+    [
+     "2025-01-15",
+     3.25
+    ],
+    [
+     "2025-01-30",
+     3.0
+    ],
+    [
+     "2025-03-13",
+     2.75
+    ],
+    [
+     "2025-04-01",
+     2.75
+    ],
+    [
+     "2025-04-15",
+     2.75
+    ],
+    [
+     "2025-05-01",
+     2.75
+    ],
+    [
+     "2025-05-15",
+     2.75
+    ],
+    [
+     "2025-07-01",
+     2.75
+    ],
+    [
+     "2025-07-15",
+     2.75
+    ],
+    [
+     "2025-08-01",
+     2.75
+    ],
+    [
+     "2025-08-15",
+     2.75
+    ],
+    [
+     "2025-09-01",
+     2.75
+    ],
+    [
+     "2025-09-15",
+     2.75
+    ],
+    [
+     "2025-09-18",
+     2.5
+    ],
+    [
+     "2025-10-01",
+     2.5
+    ],
+    [
+     "2025-10-15",
+     2.5
+    ],
+    [
+     "2025-10-30",
+     2.25
+    ],
+    [
+     "2025-12-01",
+     2.25
+    ],
+    [
+     "2025-12-15",
+     2.25
+    ],
+    [
+     "2026-01-01",
+     2.25
+    ],
+    [
+     "2026-01-15",
+     2.25
+    ],
+    [
+     "2026-04-01",
+     2.25
+    ],
+    [
+     "2026-04-15",
+     2.25
+    ],
+    [
+     "2026-05-01",
+     2.25
+    ],
+    [
+     "2026-05-15",
+     2.25
+    ],
+    [
+     "2026-06-01",
+     2.25
+    ],
+    [
+     "2026-06-15",
+     2.25
+    ],
+    [
+     "2026-07-01",
+     2.25
+    ],
+    [
+     "2026-07-15",
+     2.25
+    ],
+    [
+     "2026-09-01",
+     2.25
+    ],
+    [
+     "2026-09-15",
+     2.25
+    ],
+    [
+     "2026-10-01",
+     2.25
+    ],
+    [
+     "2026-10-15",
+     2.25
+    ],
+    [
+     "2026-10-29",
+     2.5
+    ],
+    [
+     "2026-11-19",
+     2.5
+    ]
+   ],
+   "source_name": "Bank of Canada Valet API",
+   "source_url": "https://www.bankofcanada.ca/valet/observations/V39079/json",
+   "status": "verified",
+   "last_checked": "2026-11-20",
+   "auto": true
+  },
+  "next_decision": {
+   "date": "2026-12-09",
+   "source_name": "Bank of Canada",
+   "source_url": "https://www.bankofcanada.ca/core-functions/monetary-policy/key-interest-rate/",
+   "status": "verified",
+   "last_checked": "2026-11-20",
+   "auto": true
+  },
+  "posted": {
+   "as_of": "2026-11-18",
+   "rows": [
+    {
+     "series": "V80691311",
+     "label": "Prime rate",
+     "value": 4.7
+    },
+    {
+     "series": "V80691333",
+     "label": "1-year fixed (posted)",
+     "value": 5.49
+    },
+    {
+     "series": "V80691334",
+     "label": "3-year fixed (posted)",
+     "value": 6.05
+    },
+    {
+     "series": "V80691335",
+     "label": "5-year fixed (posted)",
+     "value": 6.19
+    }
+   ],
+   "explain": "Posted rates are the big six banks' advertised rates. Most borrowers negotiate lower.",
+   "source_name": "Bank of Canada Valet API (chartered bank posted rates, weekly)",
+   "source_url": "https://www.bankofcanada.ca/valet/observations/group/chartered_bank_interest/json",
+   "status": "verified",
+   "last_checked": "2026-11-20",
+   "auto": true
+  },
+  "actual": {
+   "as_of": "2026-09-01",
+   "rows": [
+    {
+     "series": "V122667782",
+     "label": "Variable",
+     "uninsured": 3.89,
+     "insured_series": "V122667776",
+     "insured": 3.75
+    },
+    {
+     "series": "V122667784",
+     "label": "Fixed 1 to <3 yr",
+     "uninsured": 5.19,
+     "insured_series": "V122667778",
+     "insured": 4.62
+    },
+    {
+     "series": "V122667785",
+     "label": "Fixed 3 to <5 yr",
+     "uninsured": 4.2,
+     "insured_series": "V122667779",
+     "insured": 4.08
+    },
+    {
+     "series": "V122667786",
+     "label": "Fixed 5 yr+",
+     "uninsured": 4.66,
+     "insured_series": "V122667780",
+     "insured": 4.15
+    }
+   ],
+   "explain": "What new borrowers actually got: average rates on new mortgages funded by chartered banks (monthly, about two months behind).",
+   "source_name": "Bank of Canada Valet API (A4 rates on new lending, monthly)",
+   "source_url": "https://www.bankofcanada.ca/valet/observations/group/A4_RATES_MORTGAGES/json",
+   "status": "verified",
+   "last_checked": "2026-11-20",
+   "auto": true
+  }
+ }
+}

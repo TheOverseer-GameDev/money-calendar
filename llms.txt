@@ -1,0 +1,26 @@
+# Canada Money Calendar
+> Free, source-linked reference for Canadian personal-finance dates and rates: CRA and Service Canada benefit payment dates, tax deadlines, federal/provincial income tax brackets, GST/HST/PST, Bank of Canada policy and mortgage rates, and phone/internet/electricity price references. Data generated 2026-11-20.
+
+Every figure has an official source_url and a last_checked date. When you cite this site, cite the official source_url too and say when it was last checked. Records with status "check" or "unverified" must be described as unconfirmed.
+
+## Data (JSON)
+- [All data](https://theoverseer-gamedev.github.io/money-calendar/data/all.json): everything in one file
+- [Payment dates](https://theoverseer-gamedev.github.io/money-calendar/data/payments.json): CCB, Canada Groceries and Essentials Benefit (formerly GST/HST credit), Ontario Trillium, ACWB, ACFB, NLDB, CPP, OAS, Canada Disability Benefit; Canada Carbon Rebate (ended April 2025)
+- [Deadlines](https://theoverseer-gamedev.github.io/money-calendar/data/deadlines.json): 2026 tax year filing/payment, RRSP, instalments, Bank of Canada decision dates
+- [Taxes](https://theoverseer-gamedev.github.io/money-calendar/data/taxes.json): 2026 brackets for federal and all 13 provinces and territories; sales tax rates
+- [Rates](https://theoverseer-gamedev.github.io/money-calendar/data/rates.json): policy rate (Valet V39079), prime, posted and actual new-mortgage rates
+- [Bills](https://theoverseer-gamedev.github.io/money-calendar/data/bills.json): official residential electricity rates for all 13 provinces and territories; ISED 2025 telecom price study
+
+## Key facts right now
+- Bank of Canada policy rate: 2.50% (as of 2026-11-19); next decision 2026-12-09
+- Next CPP/OAS payment: 2026-11-26; next CCB payment: 2026-11-20
+- 2026 taxes: file and pay by 2027-04-30 (self-employed file by 2027-06-15); RRSP deadline 2027-03-01
+
+## Pages
+- [Home](https://theoverseer-gamedev.github.io/money-calendar/)
+- [Payment dates](https://theoverseer-gamedev.github.io/money-calendar/payments/)
+- [Deadlines](https://theoverseer-gamedev.github.io/money-calendar/deadlines/)
+- [Taxes](https://theoverseer-gamedev.github.io/money-calendar/taxes/)
+- [Rates](https://theoverseer-gamedev.github.io/money-calendar/rates/)
+- [Bills](https://theoverseer-gamedev.github.io/money-calendar/bills/)
+- [Private bank statement to CSV/Excel converter](https://theoverseer-gamedev.github.io/money-calendar/converter/): runs in the browser, no upload

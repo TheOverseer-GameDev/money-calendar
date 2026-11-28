@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://theoverseer-gamedev.github.io/money-calendar/sitemap.xml

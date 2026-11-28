@@ -1,0 +1,593 @@
+{
+ "site": "Canada Money Calendar",
+ "generated": "2026-11-20",
+ "license_note": "Underlying data from Government of Canada sources is under the Open Government Licence - Canada; others as noted per source.",
+ "fields": "Each record: source_name, source_url, status (verified|check|unverified), last_checked (ISO date).",
+ "bills": {
+  "hydro": [
+   {
+    "id": "on",
+    "province": "ON",
+    "name": "Ontario (OEB Regulated Price Plan)",
+    "effective": "2026-11-01",
+    "plans": [
+     {
+      "plan": "Time-of-Use (winter)",
+      "items": [
+       {
+        "label": "Off-peak · weekdays 7pm–7am, weekends",
+        "cents": 9.1
+       },
+       {
+        "label": "Mid-peak · weekdays 11am–5pm",
+        "cents": 14.6
+       },
+       {
+        "label": "On-peak · weekdays 7–11am, 5–7pm",
+        "cents": 18.9
+       }
+      ]
+     },
+     {
+      "plan": "Ultra-Low Overnight",
+      "items": [
+       {
+        "label": "Ultra-low · every day 11pm–7am",
+        "cents": 3.7
+       },
+       {
+        "label": "Weekend off-peak",
+        "cents": 9.1
+       },
+       {
+        "label": "Mid-peak",
+        "cents": 14.6
+       },
+       {
+        "label": "On-peak · weekdays 4–9pm",
+        "cents": 37.7
+       }
+      ]
+     },
+     {
+      "plan": "Tiered (winter)",
+      "items": [
+       {
+        "label": "Tier 1 · first 1,000 kWh/month",
+        "cents": 11.2
+       },
+       {
+        "label": "Tier 2 · above 1,000 kWh",
+        "cents": 13.2
+       }
+      ]
+     }
+    ],
+    "note": "Electricity line only. Delivery, regulatory charges and HST are extra.",
+    "source_name": "Ontario Energy Board",
+    "source_url": "https://www.oeb.ca/consumer-information-and-protection/electricity-rates",
+    "status": "verified",
+    "last_checked": "2026-11-20",
+    "auto": true
+   },
+   {
+    "id": "bc",
+    "province": "BC",
+    "name": "British Columbia (BC Hydro, tiered RS 1101)",
+    "effective": "2026-04-01",
+    "plans": [
+     {
+      "plan": "Residential tiered",
+      "items": [
+       {
+        "label": "Tier 1 · first ~675 kWh per 30 days",
+        "cents": 11.87
+       },
+       {
+        "label": "Tier 2 · above threshold",
+        "cents": 14.08
+       },
+       {
+        "label": "Basic charge (per day)",
+        "cents": 23.44,
+        "unit": "¢/day"
+       }
+      ]
+     }
+    ],
+    "source_name": "BC Hydro",
+    "source_url": "https://app.bchydro.com/accounts-billing/rates-energy-use/electricity-rates/residential-rates/tiered.html",
+    "status": "verified",
+    "last_checked": "2026-11-20",
+    "auto": true
+   },
+   {
+    "id": "qc",
+    "province": "QC",
+    "name": "Quebec (Hydro-Québec Rate D)",
+    "effective": "2026-04-01",
+    "plans": [
+     {
+      "plan": "Rate D",
+      "items": [
+       {
+        "label": "First 40 kWh per day",
+        "cents": 7.065
+       },
+       {
+        "label": "Remaining kWh",
+        "cents": 11.142
+       },
+       {
+        "label": "System access charge (per day)",
+        "cents": 46.154,
+        "unit": "¢/day"
+       }
+      ]
+     }
+    ],
+    "source_name": "Hydro-Québec (Electricity Rates, April 1, 2026)",
+    "source_url": "https://www.hydroquebec.com/data/documents-donnees/pdf/electricity-rates.pdf",
+    "status": "verified",
+    "last_checked": "2026-11-20",
+    "auto": true
+   },
+   {
+    "id": "ab",
+    "province": "AB",
+    "name": "Alberta (Rate of Last Resort, energy only)",
+    "effective": "2025-01-01",
+    "plans": [
+     {
+      "plan": "Default Rate of Last Resort (energy charge only, through Dec 31, 2026)",
+      "items": [
+       {
+        "label": "EPCOR Distribution (Edmonton)",
+        "cents": 12.01
+       },
+       {
+        "label": "FortisAlberta",
+        "cents": 12.01
+       },
+       {
+        "label": "ATCO Electric",
+        "cents": 12.02
+       },
+       {
+        "label": "ENMAX Power (Calgary)",
+        "cents": 12.06
+       }
+      ]
+     }
+    ],
+    "note": "Alberta has a competitive retail market. These are the AUC-approved default Rate of Last Resort (RoLR) energy charges only, in place from Jan 1, 2025 through Dec 31, 2026. Delivery, billing and other charges are extra. Competitive retailer contracts differ.",
+    "source_name": "Alberta Utilities Consumer Advocate (default rates)",
+    "source_url": "https://ucahelps.alberta.ca/utility-choices/current-rates-and-pricing/default-rates/",
+    "status": "verified",
+    "last_checked": "2026-11-20",
+    "auto": false
+   },
+   {
+    "id": "sk",
+    "province": "SK",
+    "name": "Saskatchewan (SaskPower residential)",
+    "effective": "2026-02-01",
+    "plans": [
+     {
+      "plan": "Standard residential (E01 city / E03 rural)",
+      "items": [
+       {
+        "label": "Energy charge (all kWh)",
+        "cents": 15.476
+       },
+       {
+        "label": "Basic monthly charge",
+        "cents": 31.16,
+        "unit": "$/month"
+       }
+      ]
+     }
+    ],
+    "note": "Same energy and basic charges for city (E01) and rural (E03). Taxes and surcharges are extra. The Feb 1, 2026 increase was implemented on an interim basis pending the Saskatchewan Rate Review Panel process. Diesel (E04) communities have a higher second-block rate.",
+    "source_name": "SaskPower (Residential Rates, effective February 1, 2026)",
+    "source_url": "https://www.saskpower.com/-/media/SaskPower/Accounts-and-Services/Rates/Service-Rates/Power-Supply-Rates/Report-Rates-Residential.pdf",
+    "status": "verified",
+    "last_checked": "2026-11-20",
+    "auto": false
+   },
+   {
+    "id": "mb",
+    "province": "MB",
+    "name": "Manitoba (Manitoba Hydro residential standard)",
+    "effective": "2026-01-01",
+    "plans": [
+     {
+      "plan": "Residential standard (Tariff 2026-01)",
+      "items": [
+       {
+        "label": "Energy charge (all kWh)",
+        "cents": 9.97
+       },
+       {
+        "label": "Basic monthly charge (≤200 Amp)",
+        "cents": 9.84,
+        "unit": "$/month"
+       },
+       {
+        "label": "Basic monthly charge (>200 Amp)",
+        "cents": 19.68,
+        "unit": "$/month"
+       }
+      ]
+     }
+    ],
+    "note": "4.0% increase effective January 1, 2026, approved on an interim basis by the Public Utilities Board (Order 1/26). Seasonal and diesel-zone rates differ.",
+    "source_name": "Manitoba Hydro (residential rates)",
+    "source_url": "https://www.hydro.mb.ca/account/rates/residential/",
+    "status": "verified",
+    "last_checked": "2026-11-20",
+    "auto": false
+   },
+   {
+    "id": "nb",
+    "province": "NB",
+    "name": "New Brunswick (NB Power residential)",
+    "effective": "2026-04-14",
+    "plans": [
+     {
+      "plan": "Residential service (all kWh)",
+      "items": [
+       {
+        "label": "Energy charge (15.39¢ base + 0.45¢ variance)",
+        "cents": 15.84
+       },
+       {
+        "label": "Service charge, urban",
+        "cents": 30.82,
+        "unit": "$/month"
+       },
+       {
+        "label": "Service charge, rural or seasonal",
+        "cents": 33.82,
+        "unit": "$/month"
+       }
+      ]
+     }
+    ],
+    "note": "Total energy charge includes the variance account charge. HST is extra.",
+    "source_name": "NB Power (residential rates)",
+    "source_url": "https://www.nbpower.com/en/products-services/residential/rates",
+    "status": "verified",
+    "last_checked": "2026-11-20",
+    "auto": false
+   },
+   {
+    "id": "ns",
+    "province": "NS",
+    "name": "Nova Scotia (Nova Scotia Power standard residential)",
+    "effective": "2026-05-01",
+    "plans": [
+     {
+      "plan": "Standard residential (Domestic Service Tariff, all-in energy)",
+      "items": [
+       {
+        "label": "Energy charge (includes FAM, DSM and storm riders)",
+        "cents": 19.128
+       },
+       {
+        "label": "Base / customer charge",
+        "cents": 20.08,
+        "unit": "$/month"
+       }
+      ]
+     }
+    ],
+    "note": "All-in energy charge as published on NS Power's standard residential rates page, updated as of May 1, 2026. The May 2026 tariff book lists a base energy charge of 18.324¢/kWh before riders; riders can change. Time-of-day, time-of-use and critical-peak options exist.",
+    "source_name": "Nova Scotia Power (standard residential service rate)",
+    "source_url": "https://www.nspower.ca/your-home/residential-rates/standard-residential",
+    "status": "verified",
+    "last_checked": "2026-11-20",
+    "auto": false
+   },
+   {
+    "id": "pe",
+    "province": "PE",
+    "name": "Prince Edward Island (Maritime Electric residential)",
+    "effective": "2026-08-01",
+    "plans": [
+     {
+      "plan": "Residential urban / rural / seasonal (Rate N-28, Aug 1, 2026)",
+      "items": [
+       {
+        "label": "First 2,000 kWh per billing period",
+        "cents": 17.84
+       },
+       {
+        "label": "Balance of kWh",
+        "cents": 14.23
+       },
+       {
+        "label": "Service charge, urban",
+        "cents": 24.57,
+        "unit": "$/month"
+       },
+       {
+        "label": "Service charge, rural or seasonal",
+        "cents": 26.92,
+        "unit": "$/month"
+       }
+      ]
+     }
+    ],
+    "note": "Schedule of adjusted rates including the Energy Cost Adjustment Mechanism, effective August 1, 2026. A higher-service-charge seasonal option also exists.",
+    "source_name": "Maritime Electric (Rate Schedules N-28, effective August 1, 2026)",
+    "source_url": "https://www.maritimeelectric.com/media/q1fcy52a/602000-section-n-28-effective-august-1-2026.pdf",
+    "status": "verified",
+    "last_checked": "2026-11-20",
+    "auto": false
+   },
+   {
+    "id": "nl",
+    "province": "NL",
+    "name": "Newfoundland and Labrador (Newfoundland Power Rate #1.1)",
+    "effective": "2026-07-01",
+    "plans": [
+     {
+      "plan": "Domestic service Rate #1.1 (island of Newfoundland)",
+      "items": [
+       {
+        "label": "Energy charge (all kWh, includes municipal tax and rate stabilization)",
+        "cents": 15.587
+       },
+       {
+        "label": "Basic customer charge (≤200 Amp)",
+        "cents": 17.36,
+        "unit": "$/month"
+       },
+       {
+        "label": "Basic customer charge (>200 Amp)",
+        "cents": 22.36,
+        "unit": "$/month"
+       }
+      ]
+     }
+    ],
+    "note": "From Newfoundland Power's schedule of rates effective July 1, 2026. HST is extra. A 1.5% prompt-payment discount applies if the bill is paid within 10 days. An optional seasonal rate (#1.1S) adjusts the energy charge in winter and non-winter months. These figures are for Newfoundland Power's island service territory; Labrador is served by Newfoundland and Labrador Hydro under separate rates, which are not listed here.",
+    "source_name": "Newfoundland Power (Schedule of Rates, Rules and Regulations, effective July 1, 2026)",
+    "source_url": "https://www.newfoundlandpower.com/-/media/PDFs/Business-Services/Commercial-Rates/RateBook_July1_2026_20260612.pdf",
+    "status": "verified",
+    "last_checked": "2026-11-20",
+    "auto": false
+   },
+   {
+    "id": "yt",
+    "province": "YT",
+    "name": "Yukon (hydro non-government residential, with Riders R and J)",
+    "effective": "2026-04-01",
+    "plans": [
+     {
+      "plan": "Hydro non-government (incl. Whitehorse), rates with Rider R 14.38% and Rider J 100.23%",
+      "items": [
+       {
+        "label": "First 1,000 kWh",
+        "cents": 26.05
+       },
+       {
+        "label": "1,001 to 2,500 kWh",
+        "cents": 27.51
+       },
+       {
+        "label": "Above 2,500 kWh",
+        "cents": 30.02
+       },
+       {
+        "label": "Customer charge",
+        "cents": 31.44,
+        "unit": "$/month"
+       }
+      ]
+     }
+    ],
+    "note": "All-in figures from Yukon Energy's official base-rate cross-reference including ATCO Electric Yukon Rider R (14.38%, since Sept 1, 2024) and Yukon Energy Rider J (100.23%, effective April 1, 2026). A fuel rider (Rider F) or other riders may also appear on a bill. Old Crow and diesel communities have different third-block rates. Government residential rates differ.",
+    "source_name": "Yukon Energy (base rates with Riders R and J, effective April 1, 2026)",
+    "source_url": "https://yukonenergy.ca/media/site_documents/Base_Rates_with_R_and_J_Cross-Reference_effective_April_1__2026.pdf",
+    "status": "verified",
+    "last_checked": "2026-11-20",
+    "auto": false
+   },
+   {
+    "id": "nt",
+    "province": "NT",
+    "name": "Northwest Territories (NTPC residential, by community group)",
+    "effective": "2026-09-01",
+    "plans": [
+     {
+      "plan": "Thermal-zone communities (actual energy charge)",
+      "items": [
+       {
+        "label": "Energy charge (all kWh, actual)",
+        "cents": 88.96
+       },
+       {
+        "label": "First 1,000 kWh after GNWT subsidy (your cost)",
+        "cents": 36.5
+       },
+       {
+        "label": "Service fee",
+        "cents": 18.0,
+        "unit": "$/month"
+       }
+      ]
+     },
+     {
+      "plan": "Norman Wells (actual energy charge)",
+      "items": [
+       {
+        "label": "Energy charge (all kWh, actual)",
+        "cents": 71.3
+       },
+       {
+        "label": "First 1,000 kWh after GNWT subsidy (your cost)",
+        "cents": 36.5
+       },
+       {
+        "label": "Service fee",
+        "cents": 18.0,
+        "unit": "$/month"
+       }
+      ]
+     },
+     {
+      "plan": "Behchokǫ̀ / Dettah (actual energy charge)",
+      "items": [
+       {
+        "label": "Energy charge (all kWh, actual)",
+        "cents": 39.68
+       },
+       {
+        "label": "First 1,000 kWh after GNWT subsidy (your cost)",
+        "cents": 36.5
+       },
+       {
+        "label": "Service fee",
+        "cents": 18.0,
+        "unit": "$/month"
+       }
+      ]
+     },
+     {
+      "plan": "Fort Resolution / Fort Smith / Hay River",
+      "items": [
+       {
+        "label": "Energy charge (all kWh)",
+        "cents": 32.42
+       },
+       {
+        "label": "Service fee",
+        "cents": 18.0,
+        "unit": "$/month"
+       }
+      ]
+     }
+    ],
+    "note": "Rates effective September 1, 2026, from NTPC's residential electrical rates page. Additional riders also apply and differ by community (NWT Stabilization, GRA Shortfall, Sunk Cost Deferral, and the GNWT Territorial Power Support Program / cost-of-living subsidy on the first 1,000 kWh). If you use more than 1,000 kWh per month between September 1 and March 31, the higher unsubsidized rate applies to the extra use. Yellowknife retail service is provided by Naka Power, not these NTPC residential tables, so it is not listed here.",
+    "source_name": "Northwest Territories Power Corporation (residential electrical rates)",
+    "source_url": "https://www.ntpc.com/customer-service/residential-service/residential-electrical-rates",
+    "status": "verified",
+    "last_checked": "2026-11-20",
+    "auto": false
+   },
+   {
+    "id": "nu",
+    "province": "NU",
+    "name": "Nunavut (Qulliq Energy, non-government residential)",
+    "effective": "2025-04-01",
+    "plans": [
+     {
+      "plan": "Non-government residential (domestic)",
+      "items": [
+       {
+        "label": "Energy charge (full cost)",
+        "cents": 74.94
+       },
+       {
+        "label": "Monthly service charge (covered by NESP)",
+        "cents": 36.0,
+        "unit": "$/month"
+       }
+      ]
+     }
+    ],
+    "note": "74.94¢/kWh is the non-government residential rate on QEC's customer-rates page (checked 2026-11-20). That page still carried an 'effective October 1, 2023' label, but the same 74.94¢ figure and a $36 monthly service charge (covered by the Nunavut Electricity Subsidy Program so the customer is not billed for it) were set as interim rates effective April 1, 2025. A subsidized block of 700 kWh (Apr–Sep) or 1,000 kWh (Oct–Mar) per 30 days applies; use above the threshold is billed at the full rate. A Fuel Stabilization Rate rider may also apply; QEC filed a March 2026 FSR application, and the in-force rider amount was not confirmed on the rates page.",
+    "source_name": "Qulliq Energy Corporation (customer rates; April 1, 2025 interim rates announcement)",
+    "source_url": "https://www.qec.nu.ca/customer-care/accounts-and-billing/customer-rates",
+    "status": "verified",
+    "last_checked": "2026-11-20",
+    "auto": false
+   }
+  ],
+  "hydro_missing": [],
+  "wireless": {
+   "study": "ISED price comparison study, 2025 edition (published May 7, 2026)",
+   "rows": [
+    {
+     "level": "Talk & text (450 min, 300 texts)",
+     "avg": 37.28,
+     "min": 8.66
+    },
+    {
+     "level": "Unlimited talk + 5 GB+",
+     "avg": 70.63,
+     "min": 30.45
+    },
+    {
+     "level": "Unlimited talk + 20 GB+",
+     "avg": 73.51,
+     "min": 32.77
+    },
+    {
+     "level": "Unlimited talk + 50 GB+",
+     "avg": 75.97,
+     "min": 38.42
+    },
+    {
+     "level": "Unlimited talk + 100 GB+",
+     "avg": 87.87,
+     "min": 50.85
+    }
+   ],
+   "source_name": "Innovation, Science and Economic Development Canada",
+   "source_url": "https://ised-isde.canada.ca/site/spectrum-management-telecommunications/sites/default/files/documents/2025%20ISED%20Telcom%20Pricing%20Study-English.pdf",
+   "status": "verified",
+   "last_checked": "2026-11-20",
+   "auto": false,
+   "note": "Weighted national averages before tax, fall 2025 sampling. Prices change often, so check with providers."
+  },
+  "internet": {
+   "study": "ISED price comparison study, 2025 edition (published May 7, 2026)",
+   "rows": [
+    {
+     "level": "1–15 Mbps",
+     "avg": 41.43,
+     "min": 30.92
+    },
+    {
+     "level": "16–49 Mbps",
+     "avg": 59.75,
+     "min": 36.7
+    },
+    {
+     "level": "50+ Mbps",
+     "avg": 79.04,
+     "min": 43.0
+    },
+    {
+     "level": "100+ Mbps",
+     "avg": 83.65,
+     "min": 49.38
+    },
+    {
+     "level": "250+ Mbps",
+     "avg": 93.03,
+     "min": 52.45
+    },
+    {
+     "level": "500+ Mbps",
+     "avg": 99.64,
+     "min": 52.45
+    },
+    {
+     "level": "900+ Mbps",
+     "avg": 108.4,
+     "min": 52.45
+    }
+   ],
+   "source_name": "Innovation, Science and Economic Development Canada",
+   "source_url": "https://ised-isde.canada.ca/site/spectrum-management-telecommunications/sites/default/files/documents/2025%20ISED%20Telcom%20Pricing%20Study-English.pdf",
+   "status": "verified",
+   "last_checked": "2026-11-20",
+   "auto": false,
+   "note": "Weighted national averages before tax, fall 2025 sampling."
+  }
+ }
+}

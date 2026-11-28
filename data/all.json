@@ -1,0 +1,1897 @@
+{
+ "site": "Canada Money Calendar",
+ "generated": "2026-11-20",
+ "license_note": "Underlying data from Government of Canada sources is under the Open Government Licence - Canada; others as noted per source.",
+ "fields": "Each record: source_name, source_url, status (verified|check|unverified), last_checked (ISO date).",
+ "payments": [
+  {
+   "id": "ccb",
+   "name": "Canada child benefit (CCB)",
+   "short": "CCB",
+   "who": "Families with kids under 18 (includes related provincial programs, e.g. Ontario child benefit)",
+   "color": "violet",
+   "dates": [
+    "2026-01-20",
+    "2026-02-20",
+    "2026-03-20",
+    "2026-04-20",
+    "2026-05-20",
+    "2026-06-19",
+    "2026-07-20",
+    "2026-08-20",
+    "2026-09-18",
+    "2026-10-20",
+    "2026-11-20",
+    "2026-12-11",
+    "2027-01-20",
+    "2027-02-19",
+    "2027-03-19",
+    "2027-04-20",
+    "2027-05-20",
+    "2027-06-18",
+    "2027-07-20",
+    "2027-08-20",
+    "2027-09-20",
+    "2027-10-20",
+    "2027-11-19",
+    "2027-12-13"
+   ],
+   "source_name": "Service Canada (benefits payment dates calendar)",
+   "source_url": "https://www.canada.ca/en/services/benefits/calendar.html",
+   "status": "verified",
+   "last_checked": "2026-11-20",
+   "auto": true
+  },
+  {
+   "id": "cgeb",
+   "name": "Canada Groceries and Essentials Benefit (formerly GST/HST credit)",
+   "short": "Groceries & Essentials",
+   "who": "Low and modest income individuals and families. Renamed from the GST/HST credit; Jan and Apr 2026 were paid as the GST/HST credit.",
+   "color": "green",
+   "dates": [
+    "2026-01-05",
+    "2026-04-02",
+    "2026-07-03",
+    "2026-10-05",
+    "2027-01-05",
+    "2027-04-05",
+    "2027-07-05",
+    "2027-10-05"
+   ],
+   "source_name": "Service Canada (benefits payment dates calendar)",
+   "source_url": "https://www.canada.ca/en/services/benefits/calendar.html",
+   "status": "verified",
+   "last_checked": "2026-11-20",
+   "auto": true,
+   "note": "January and April 2026 were paid as the GST/HST credit; later 2026 and 2027 dates are under the Canada Groceries and Essentials Benefit name. 2027 dates were published on the Service Canada benefits calendar (the CRA payment-dates page still listed only the 2026 dates when last checked)."
+  },
+  {
+   "id": "otb",
+   "name": "Ontario Trillium Benefit (OTB)",
+   "short": "Ontario Trillium",
+   "who": "Ontario residents: energy and property tax credit, Northern Ontario energy credit, sales tax credit",
+   "color": "blue",
+   "province": "ON",
+   "dates": [
+    "2026-01-09",
+    "2026-02-10",
+    "2026-03-10",
+    "2026-04-10",
+    "2026-05-08",
+    "2026-06-10",
+    "2026-07-10",
+    "2026-08-10",
+    "2026-09-10",
+    "2026-10-09",
+    "2026-11-10",
+    "2026-12-10",
+    "2027-01-08",
+    "2027-02-10",
+    "2027-03-10",
+    "2027-04-09",
+    "2027-05-10",
+    "2027-06-10",
+    "2027-07-09",
+    "2027-08-10",
+    "2027-09-10",
+    "2027-10-08",
+    "2027-11-10",
+    "2027-12-10"
+   ],
+   "source_name": "Service Canada (benefits payment dates calendar)",
+   "source_url": "https://www.canada.ca/en/services/benefits/calendar.html",
+   "status": "verified",
+   "last_checked": "2026-11-20",
+   "auto": true
+  },
+  {
+   "id": "acwb",
+   "name": "Advanced Canada workers benefit (ACWB)",
+   "short": "Workers benefit",
+   "who": "Low-income workers who qualify for advance payments",
+   "color": "amber",
+   "dates": [
+    "2026-01-12",
+    "2026-07-10",
+    "2026-10-09",
+    "2027-01-12",
+    "2027-07-12",
+    "2027-10-12"
+   ],
+   "source_name": "Service Canada (benefits payment dates calendar)",
+   "source_url": "https://www.canada.ca/en/services/benefits/calendar.html",
+   "status": "verified",
+   "last_checked": "2026-11-20",
+   "auto": true
+  },
+  {
+   "id": "acfb",
+   "name": "Alberta child and family benefit (ACFB)",
+   "short": "Alberta child & family",
+   "who": "Alberta families with kids",
+   "color": "pink",
+   "province": "AB",
+   "dates": [
+    "2026-02-27",
+    "2026-05-27",
+    "2026-08-27",
+    "2026-11-27",
+    "2027-02-26",
+    "2027-05-27",
+    "2027-08-27",
+    "2027-11-26"
+   ],
+   "source_name": "Service Canada (benefits payment dates calendar)",
+   "source_url": "https://www.canada.ca/en/services/benefits/calendar.html",
+   "status": "verified",
+   "last_checked": "2026-11-20",
+   "auto": true
+  },
+  {
+   "id": "nldb",
+   "name": "Newfoundland and Labrador disability benefit (NLDB)",
+   "short": "NL disability",
+   "who": "Eligible NL residents",
+   "color": "cyan",
+   "province": "NL",
+   "dates": [
+    "2026-01-23",
+    "2026-02-25",
+    "2026-03-25",
+    "2026-04-24",
+    "2026-05-25",
+    "2026-06-25",
+    "2026-07-24",
+    "2026-08-25",
+    "2026-09-25",
+    "2026-10-23",
+    "2026-11-25",
+    "2026-12-24",
+    "2027-01-25",
+    "2027-02-25",
+    "2027-03-25",
+    "2027-04-23",
+    "2027-05-25",
+    "2027-06-25",
+    "2027-07-23",
+    "2027-08-25",
+    "2027-09-24",
+    "2027-10-25",
+    "2027-11-25",
+    "2027-12-24"
+   ],
+   "source_name": "Service Canada (benefits payment dates calendar)",
+   "source_url": "https://www.canada.ca/en/services/benefits/calendar.html",
+   "status": "verified",
+   "last_checked": "2026-11-20",
+   "auto": true
+  },
+  {
+   "id": "cpp",
+   "name": "Canada Pension Plan (CPP)",
+   "short": "CPP",
+   "who": "CPP retirement, disability, children's and survivor benefits",
+   "color": "violet",
+   "dates": [
+    "2026-01-28",
+    "2026-02-25",
+    "2026-03-27",
+    "2026-04-28",
+    "2026-05-27",
+    "2026-06-26",
+    "2026-07-29",
+    "2026-08-27",
+    "2026-09-25",
+    "2026-10-28",
+    "2026-11-26",
+    "2026-12-22",
+    "2027-01-27",
+    "2027-02-24",
+    "2027-03-25",
+    "2027-04-28",
+    "2027-05-27",
+    "2027-06-28",
+    "2027-07-28",
+    "2027-08-27",
+    "2027-09-27",
+    "2027-10-27",
+    "2027-11-26",
+    "2027-12-22"
+   ],
+   "facts": [
+    {
+     "label": "Maximum at 65 (January 2026)",
+     "value": "$1,507.65/month"
+    },
+    {
+     "label": "Average (Oct to Dec 2026)",
+     "value": "$858.34/month"
+    }
+   ],
+   "source_name": "Service Canada",
+   "source_url": "https://www.canada.ca/en/services/benefits/calendar.html",
+   "status": "verified",
+   "last_checked": "2026-11-20",
+   "auto": true
+  },
+  {
+   "id": "oas",
+   "name": "Old Age Security (OAS)",
+   "short": "OAS & GIS",
+   "who": "OAS pension, Guaranteed Income Supplement, Allowance, Allowance for the Survivor",
+   "color": "blue",
+   "dates": [
+    "2026-01-28",
+    "2026-02-25",
+    "2026-03-27",
+    "2026-04-28",
+    "2026-05-27",
+    "2026-06-26",
+    "2026-07-29",
+    "2026-08-27",
+    "2026-09-25",
+    "2026-10-28",
+    "2026-11-26",
+    "2026-12-22",
+    "2027-01-27",
+    "2027-02-24",
+    "2027-03-25",
+    "2027-04-28",
+    "2027-05-27",
+    "2027-06-28",
+    "2027-07-28",
+    "2027-08-27",
+    "2027-09-27",
+    "2027-10-27",
+    "2027-11-26",
+    "2027-12-22"
+   ],
+   "facts": [
+    {
+     "label": "Maximum at 65 to 74 (Oct to Dec 2026)",
+     "value": "$762.50/month"
+    },
+    {
+     "label": "Maximum at 75+ (Oct to Dec 2026)",
+     "value": "$838.75/month"
+    }
+   ],
+   "source_name": "Service Canada",
+   "source_url": "https://www.canada.ca/en/services/benefits/calendar.html",
+   "status": "verified",
+   "last_checked": "2026-11-20",
+   "auto": true
+  },
+  {
+   "id": "cdb",
+   "name": "Canada Disability Benefit",
+   "short": "Disability Benefit",
+   "who": "Eligible working-age people with disabilities",
+   "color": "green",
+   "dates": [
+    "2026-01-15",
+    "2026-02-19",
+    "2026-03-19",
+    "2026-04-16",
+    "2026-05-21",
+    "2026-06-18",
+    "2026-07-16",
+    "2026-08-20",
+    "2026-09-17",
+    "2026-10-15",
+    "2026-11-19",
+    "2026-12-17",
+    "2027-01-21",
+    "2027-02-18",
+    "2027-03-18",
+    "2027-04-15",
+    "2027-05-20",
+    "2027-06-17",
+    "2027-07-15",
+    "2027-08-19",
+    "2027-09-16",
+    "2027-10-21",
+    "2027-11-18",
+    "2027-12-16"
+   ],
+   "source_name": "Service Canada",
+   "source_url": "https://www.canada.ca/en/services/benefits/calendar.html",
+   "status": "verified",
+   "last_checked": "2026-11-20",
+   "auto": true
+  }
+ ],
+ "ended_programs": [
+  {
+   "id": "ccr",
+   "name": "Canada Carbon Rebate",
+   "status_text": "Ended. The final quarterly payment went out April 22, 2025, after the consumer carbon price was removed on April 1, 2025. If you were eligible but haven't filed 2021 to 2024 returns, you can still get it once CRA assesses them.",
+   "source_name": "Canada Revenue Agency",
+   "source_url": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/canada-carbon-rebate/when-expect-payments.html",
+   "status": "verified",
+   "last_checked": "2026-11-20",
+   "auto": false
+  }
+ ],
+ "deadlines": [
+  {
+   "date": "2026-12-09",
+   "title": "Bank of Canada rate decision",
+   "kind": "rate",
+   "detail": "Interest rate announcement, 9:45 a.m. ET.",
+   "source_name": "Bank of Canada",
+   "source_url": "https://www.bankofcanada.ca/core-functions/monetary-policy/key-interest-rate/",
+   "status": "verified",
+   "last_checked": "2026-11-20",
+   "auto": true
+  },
+  {
+   "date": "2026-12-15",
+   "title": "Quarterly tax instalment",
+   "kind": "tax",
+   "detail": "For people who pay tax by instalments. CRA lists the 2026 due dates as March 15, June 15, September 15 and December 15. Farmers and fishers have a single instalment due December 31.",
+   "source_name": "Canada Revenue Agency (payment due dates for required tax instalments)",
+   "source_url": "https://www.canada.ca/en/revenue-agency/services/payments/payments-cra/individual-payments/income-tax-instalments/due-dates.html",
+   "status": "verified",
+   "last_checked": "2026-11-20",
+   "auto": false
+  },
+  {
+   "date": "2027-01-27",
+   "title": "Bank of Canada rate decision",
+   "kind": "rate",
+   "detail": "Scheduled interest rate announcement.",
+   "source_name": "Bank of Canada",
+   "source_url": "https://www.bankofcanada.ca/core-functions/monetary-policy/key-interest-rate/",
+   "status": "verified",
+   "last_checked": "2026-11-20",
+   "auto": true
+  },
+  {
+   "date": "2027-02-28",
+   "title": "T4 / T4A slips due (employers)",
+   "kind": "tax",
+   "detail": "Payroll information returns are due by the last day of February.",
+   "source_name": "Canada Revenue Agency",
+   "source_url": "https://www.canada.ca/en/services/taxes/resources-for-small-and-medium-businesses/2026-tax-deadlines-canadian-businesses-self-employed-individuals.html",
+   "status": "verified",
+   "last_checked": "2026-11-20",
+   "auto": false
+  },
+  {
+   "date": "2027-03-01",
+   "title": "RRSP contribution deadline (2026 tax year)",
+   "kind": "tax",
+   "detail": "Last day to contribute and deduct on your 2026 return.",
+   "source_name": "Canada Revenue Agency",
+   "source_url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/rrsps-related-plans/important-dates-rrsp-rrif-rdsp.html",
+   "status": "verified",
+   "last_checked": "2026-11-20",
+   "auto": false
+  },
+  {
+   "date": "2027-03-03",
+   "title": "Bank of Canada rate decision",
+   "kind": "rate",
+   "detail": "Scheduled interest rate announcement.",
+   "source_name": "Bank of Canada",
+   "source_url": "https://www.bankofcanada.ca/core-functions/monetary-policy/key-interest-rate/",
+   "status": "verified",
+   "last_checked": "2026-11-20",
+   "auto": true
+  },
+  {
+   "date": "2027-03-15",
+   "title": "Quarterly tax instalment",
+   "kind": "tax",
+   "detail": "First 2027 instalment for people who pay by instalments.",
+   "source_name": "Canada Revenue Agency",
+   "source_url": "https://www.canada.ca/en/services/taxes/resources-for-small-and-medium-businesses/2026-tax-deadlines-canadian-businesses-self-employed-individuals.html",
+   "status": "verified",
+   "last_checked": "2026-11-20",
+   "auto": false
+  },
+  {
+   "date": "2027-04-28",
+   "title": "Bank of Canada rate decision",
+   "kind": "rate",
+   "detail": "Scheduled interest rate announcement.",
+   "source_name": "Bank of Canada",
+   "source_url": "https://www.bankofcanada.ca/core-functions/monetary-policy/key-interest-rate/",
+   "status": "verified",
+   "last_checked": "2026-11-20",
+   "auto": true
+  },
+  {
+   "date": "2027-04-30",
+   "title": "File & pay your 2026 taxes",
+   "kind": "tax",
+   "big": true,
+   "detail": "Filing deadline for most people, and the payment deadline for everyone, including self-employed people.",
+   "source_name": "Canada Revenue Agency",
+   "source_url": "https://www.canada.ca/en/services/taxes/resources-for-small-and-medium-businesses/2026-tax-deadlines-canadian-businesses-self-employed-individuals.html",
+   "status": "verified",
+   "last_checked": "2026-11-20",
+   "auto": false
+  },
+  {
+   "date": "2027-06-02",
+   "title": "Bank of Canada rate decision",
+   "kind": "rate",
+   "detail": "Scheduled interest rate announcement.",
+   "source_name": "Bank of Canada",
+   "source_url": "https://www.bankofcanada.ca/core-functions/monetary-policy/key-interest-rate/",
+   "status": "verified",
+   "last_checked": "2026-11-20",
+   "auto": true
+  },
+  {
+   "date": "2027-06-15",
+   "title": "Self-employed filing deadline",
+   "kind": "tax",
+   "detail": "Filing deadline if you or your spouse ran a business in 2026. Any balance was still due April 30. Also the second 2027 instalment.",
+   "source_name": "Canada Revenue Agency",
+   "source_url": "https://www.canada.ca/en/services/taxes/resources-for-small-and-medium-businesses/2026-tax-deadlines-canadian-businesses-self-employed-individuals.html",
+   "status": "verified",
+   "last_checked": "2026-11-20",
+   "auto": false
+  },
+  {
+   "date": "2027-07-21",
+   "title": "Bank of Canada rate decision",
+   "kind": "rate",
+   "detail": "Scheduled interest rate announcement.",
+   "source_name": "Bank of Canada",
+   "source_url": "https://www.bankofcanada.ca/core-functions/monetary-policy/key-interest-rate/",
+   "status": "verified",
+   "last_checked": "2026-11-20",
+   "auto": true
+  },
+  {
+   "date": "2027-09-08",
+   "title": "Bank of Canada rate decision",
+   "kind": "rate",
+   "detail": "Scheduled interest rate announcement.",
+   "source_name": "Bank of Canada",
+   "source_url": "https://www.bankofcanada.ca/core-functions/monetary-policy/key-interest-rate/",
+   "status": "verified",
+   "last_checked": "2026-11-20",
+   "auto": true
+  },
+  {
+   "date": "2027-09-15",
+   "title": "Quarterly tax instalment",
+   "kind": "tax",
+   "detail": "Third 2027 instalment.",
+   "source_name": "Canada Revenue Agency",
+   "source_url": "https://www.canada.ca/en/services/taxes/resources-for-small-and-medium-businesses/2026-tax-deadlines-canadian-businesses-self-employed-individuals.html",
+   "status": "verified",
+   "last_checked": "2026-11-20",
+   "auto": false
+  },
+  {
+   "date": "2027-10-27",
+   "title": "Bank of Canada rate decision",
+   "kind": "rate",
+   "detail": "Scheduled interest rate announcement.",
+   "source_name": "Bank of Canada",
+   "source_url": "https://www.bankofcanada.ca/core-functions/monetary-policy/key-interest-rate/",
+   "status": "verified",
+   "last_checked": "2026-11-20",
+   "auto": true
+  },
+  {
+   "date": "2027-12-08",
+   "title": "Bank of Canada rate decision",
+   "kind": "rate",
+   "detail": "Scheduled interest rate announcement.",
+   "source_name": "Bank of Canada",
+   "source_url": "https://www.bankofcanada.ca/core-functions/monetary-policy/key-interest-rate/",
+   "status": "verified",
+   "last_checked": "2026-11-20",
+   "auto": true
+  },
+  {
+   "date": "2027-12-15",
+   "title": "Quarterly tax instalment",
+   "kind": "tax",
+   "detail": "Fourth 2027 instalment.",
+   "source_name": "Canada Revenue Agency",
+   "source_url": "https://www.canada.ca/en/services/taxes/resources-for-small-and-medium-businesses/2026-tax-deadlines-canadian-businesses-self-employed-individuals.html",
+   "status": "verified",
+   "last_checked": "2026-11-20",
+   "auto": false
+  }
+ ],
+ "income_tax": {
+  "year": 2026,
+  "federal": {
+   "brackets": [
+    {
+     "from": 0,
+     "rate": 14
+    },
+    {
+     "from": 58523,
+     "rate": 20.5
+    },
+    {
+     "from": 117045,
+     "rate": 26
+    },
+    {
+     "from": 181440,
+     "rate": 29
+    },
+    {
+     "from": 258482,
+     "rate": 33
+    }
+   ],
+   "source_name": "Canada Revenue Agency",
+   "source_url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+   "status": "verified",
+   "last_checked": "2026-11-20",
+   "auto": false
+  },
+  "provinces": {
+   "AB": {
+    "name": "Alberta",
+    "brackets": [
+     {
+      "from": 0,
+      "rate": 8
+     },
+     {
+      "from": 61200,
+      "rate": 10
+     },
+     {
+      "from": 154259,
+      "rate": 12
+     },
+     {
+      "from": 185111,
+      "rate": 13
+     },
+     {
+      "from": 246813,
+      "rate": 14
+     },
+     {
+      "from": 370220,
+      "rate": 15
+     }
+    ],
+    "source_name": "Canada Revenue Agency",
+    "source_url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+    "status": "verified",
+    "last_checked": "2026-11-20",
+    "auto": false
+   },
+   "BC": {
+    "name": "British Columbia",
+    "brackets": [
+     {
+      "from": 0,
+      "rate": 5.6
+     },
+     {
+      "from": 50363,
+      "rate": 7.7
+     },
+     {
+      "from": 100728,
+      "rate": 10.5
+     },
+     {
+      "from": 115648,
+      "rate": 12.29
+     },
+     {
+      "from": 140430,
+      "rate": 14.7
+     },
+     {
+      "from": 190405,
+      "rate": 16.8
+     },
+     {
+      "from": 265545,
+      "rate": 20.5
+     }
+    ],
+    "source_name": "Canada Revenue Agency",
+    "source_url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+    "status": "verified",
+    "last_checked": "2026-11-20",
+    "auto": false
+   },
+   "MB": {
+    "name": "Manitoba",
+    "brackets": [
+     {
+      "from": 0,
+      "rate": 10.8
+     },
+     {
+      "from": 47564,
+      "rate": 12.75
+     },
+     {
+      "from": 101200,
+      "rate": 17.4
+     }
+    ],
+    "source_name": "Canada Revenue Agency",
+    "source_url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+    "status": "verified",
+    "last_checked": "2026-11-20",
+    "auto": false
+   },
+   "NB": {
+    "name": "New Brunswick",
+    "brackets": [
+     {
+      "from": 0,
+      "rate": 9.4
+     },
+     {
+      "from": 52333,
+      "rate": 14
+     },
+     {
+      "from": 104666,
+      "rate": 16
+     },
+     {
+      "from": 193861,
+      "rate": 19.5
+     }
+    ],
+    "source_name": "Canada Revenue Agency",
+    "source_url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+    "status": "verified",
+    "last_checked": "2026-11-20",
+    "auto": false
+   },
+   "NL": {
+    "name": "Newfoundland and Labrador",
+    "brackets": [
+     {
+      "from": 0,
+      "rate": 8.7
+     },
+     {
+      "from": 44678,
+      "rate": 14.5
+     },
+     {
+      "from": 89354,
+      "rate": 15.8
+     },
+     {
+      "from": 159528,
+      "rate": 17.8
+     },
+     {
+      "from": 223340,
+      "rate": 19.8
+     },
+     {
+      "from": 285319,
+      "rate": 20.8
+     },
+     {
+      "from": 570638,
+      "rate": 21.3
+     },
+     {
+      "from": 1141275,
+      "rate": 21.8
+     }
+    ],
+    "source_name": "Canada Revenue Agency",
+    "source_url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+    "status": "verified",
+    "last_checked": "2026-11-20",
+    "auto": false
+   },
+   "NS": {
+    "name": "Nova Scotia",
+    "brackets": [
+     {
+      "from": 0,
+      "rate": 8.79
+     },
+     {
+      "from": 30995,
+      "rate": 14.95
+     },
+     {
+      "from": 61991,
+      "rate": 16.67
+     },
+     {
+      "from": 97417,
+      "rate": 17.5
+     },
+     {
+      "from": 157124,
+      "rate": 21
+     }
+    ],
+    "source_name": "Canada Revenue Agency",
+    "source_url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+    "status": "verified",
+    "last_checked": "2026-11-20",
+    "auto": false
+   },
+   "NT": {
+    "name": "Northwest Territories",
+    "brackets": [
+     {
+      "from": 0,
+      "rate": 5.9
+     },
+     {
+      "from": 53003,
+      "rate": 8.6
+     },
+     {
+      "from": 106009,
+      "rate": 12.2
+     },
+     {
+      "from": 172346,
+      "rate": 14.05
+     }
+    ],
+    "source_name": "Canada Revenue Agency",
+    "source_url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+    "status": "verified",
+    "last_checked": "2026-11-20",
+    "auto": false
+   },
+   "NU": {
+    "name": "Nunavut",
+    "brackets": [
+     {
+      "from": 0,
+      "rate": 4
+     },
+     {
+      "from": 55801,
+      "rate": 7
+     },
+     {
+      "from": 111602,
+      "rate": 9
+     },
+     {
+      "from": 181439,
+      "rate": 11.5
+     }
+    ],
+    "source_name": "Canada Revenue Agency",
+    "source_url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+    "status": "verified",
+    "last_checked": "2026-11-20",
+    "auto": false
+   },
+   "ON": {
+    "name": "Ontario",
+    "brackets": [
+     {
+      "from": 0,
+      "rate": 5.05
+     },
+     {
+      "from": 53891,
+      "rate": 9.15
+     },
+     {
+      "from": 107785,
+      "rate": 11.16
+     },
+     {
+      "from": 150000,
+      "rate": 12.16
+     },
+     {
+      "from": 220000,
+      "rate": 13.16
+     }
+    ],
+    "source_name": "Canada Revenue Agency",
+    "source_url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+    "status": "verified",
+    "last_checked": "2026-11-20",
+    "auto": false,
+    "note_extra": "Ontario also charges a surtax and health premium, which aren't shown here."
+   },
+   "PE": {
+    "name": "Prince Edward Island",
+    "brackets": [
+     {
+      "from": 0,
+      "rate": 9.5
+     },
+     {
+      "from": 33928,
+      "rate": 13.47
+     },
+     {
+      "from": 65820,
+      "rate": 16.6
+     },
+     {
+      "from": 106890,
+      "rate": 17.62
+     },
+     {
+      "from": 142520,
+      "rate": 19
+     },
+     {
+      "from": 200000,
+      "rate": 20
+     }
+    ],
+    "source_name": "Canada Revenue Agency",
+    "source_url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+    "status": "verified",
+    "last_checked": "2026-11-20",
+    "auto": false
+   },
+   "QC": {
+    "name": "Quebec",
+    "brackets": [
+     {
+      "from": 0,
+      "rate": 14
+     },
+     {
+      "from": 54345,
+      "rate": 19
+     },
+     {
+      "from": 108680,
+      "rate": 24
+     },
+     {
+      "from": 132245,
+      "rate": 25.75
+     }
+    ],
+    "source_name": "Revenu Québec",
+    "source_url": "https://www.revenuquebec.ca/en/citizens/income-tax-return/completing-your-income-tax-return/income-tax-rates/",
+    "status": "verified",
+    "last_checked": "2026-11-20",
+    "auto": false,
+    "note_extra": "Quebec residents also get a 16.5% abatement of basic federal tax."
+   },
+   "SK": {
+    "name": "Saskatchewan",
+    "brackets": [
+     {
+      "from": 0,
+      "rate": 10.5
+     },
+     {
+      "from": 54532,
+      "rate": 12.5
+     },
+     {
+      "from": 155805,
+      "rate": 14.5
+     }
+    ],
+    "source_name": "Canada Revenue Agency (current-year tax rates and income brackets, 2026)",
+    "source_url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+    "status": "verified",
+    "last_checked": "2026-11-20",
+    "auto": false
+   },
+   "YT": {
+    "name": "Yukon",
+    "brackets": [
+     {
+      "from": 0,
+      "rate": 6.4
+     },
+     {
+      "from": 58523,
+      "rate": 9
+     },
+     {
+      "from": 117045,
+      "rate": 10.9
+     },
+     {
+      "from": 181440,
+      "rate": 12.8
+     },
+     {
+      "from": 500000,
+      "rate": 15
+     }
+    ],
+    "source_name": "Canada Revenue Agency (current-year tax rates and income brackets, 2026)",
+    "source_url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+    "status": "verified",
+    "last_checked": "2026-11-20",
+    "auto": false
+   }
+  }
+ },
+ "sales_tax": {
+  "rows": [
+   {
+    "code": "AB",
+    "name": "Alberta",
+    "type": "GST",
+    "gst_hst": 5,
+    "pst": 0
+   },
+   {
+    "code": "BC",
+    "name": "British Columbia",
+    "type": "GST + PST",
+    "gst_hst": 5,
+    "pst": 7
+   },
+   {
+    "code": "MB",
+    "name": "Manitoba",
+    "type": "GST + RST",
+    "gst_hst": 5,
+    "pst": 7
+   },
+   {
+    "code": "NB",
+    "name": "New Brunswick",
+    "type": "HST",
+    "gst_hst": 15,
+    "pst": 0
+   },
+   {
+    "code": "NL",
+    "name": "Newfoundland and Labrador",
+    "type": "HST",
+    "gst_hst": 15,
+    "pst": 0
+   },
+   {
+    "code": "NT",
+    "name": "Northwest Territories",
+    "type": "GST",
+    "gst_hst": 5,
+    "pst": 0
+   },
+   {
+    "code": "NS",
+    "name": "Nova Scotia",
+    "type": "HST",
+    "gst_hst": 14,
+    "pst": 0,
+    "flag": "Dropped from 15% on April 1, 2025"
+   },
+   {
+    "code": "NU",
+    "name": "Nunavut",
+    "type": "GST",
+    "gst_hst": 5,
+    "pst": 0
+   },
+   {
+    "code": "ON",
+    "name": "Ontario",
+    "type": "HST",
+    "gst_hst": 13,
+    "pst": 0
+   },
+   {
+    "code": "PE",
+    "name": "Prince Edward Island",
+    "type": "HST",
+    "gst_hst": 15,
+    "pst": 0
+   },
+   {
+    "code": "QC",
+    "name": "Quebec",
+    "type": "GST + QST",
+    "gst_hst": 5,
+    "pst": 9.975
+   },
+   {
+    "code": "SK",
+    "name": "Saskatchewan",
+    "type": "GST + PST",
+    "gst_hst": 5,
+    "pst": 6
+   },
+   {
+    "code": "YT",
+    "name": "Yukon",
+    "type": "GST",
+    "gst_hst": 5,
+    "pst": 0
+   }
+  ],
+  "source_name": "Canada Revenue Agency",
+  "source_url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/gst-hst-businesses/charge-collect-which-rate/calculator.html",
+  "status": "verified",
+  "last_checked": "2026-11-20",
+  "auto": false
+ },
+ "rates": {
+  "policy": {
+   "value": 2.5,
+   "as_of": "2026-11-19",
+   "series": "V39079",
+   "label": "Bank of Canada policy rate",
+   "history": [
+    [
+     "2024-10-11",
+     4.25
+    ],
+    [
+     "2024-10-15",
+     4.25
+    ],
+    [
+     "2024-10-24",
+     3.75
+    ],
+    [
+     "2024-11-01",
+     3.75
+    ],
+    [
+     "2024-11-15",
+     3.75
+    ],
+    [
+     "2024-12-12",
+     3.25
+    ],
+    [
+     "2025-01-01",
+     3.25
+    ],
+    [
+     "2025-01-15",
+     3.25
+    ],
+    [
+     "2025-01-30",
+     3.0
+    ],
+    [
+     "2025-03-13",
+     2.75
+    ],
+    [
+     "2025-04-01",
+     2.75
+    ],
+    [
+     "2025-04-15",
+     2.75
+    ],
+    [
+     "2025-05-01",
+     2.75
+    ],
+    [
+     "2025-05-15",
+     2.75
+    ],
+    [
+     "2025-07-01",
+     2.75
+    ],
+    [
+     "2025-07-15",
+     2.75
+    ],
+    [
+     "2025-08-01",
+     2.75
+    ],
+    [
+     "2025-08-15",
+     2.75
+    ],
+    [
+     "2025-09-01",
+     2.75
+    ],
+    [
+     "2025-09-15",
+     2.75
+    ],
+    [
+     "2025-09-18",
+     2.5
+    ],
+    [
+     "2025-10-01",
+     2.5
+    ],
+    [
+     "2025-10-15",
+     2.5
+    ],
+    [
+     "2025-10-30",
+     2.25
+    ],
+    [
+     "2025-12-01",
+     2.25
+    ],
+    [
+     "2025-12-15",
+     2.25
+    ],
+    [
+     "2026-01-01",
+     2.25
+    ],
+    [
+     "2026-01-15",
+     2.25
+    ],
+    [
+     "2026-04-01",
+     2.25
+    ],
+    [
+     "2026-04-15",
+     2.25
+    ],
+    [
+     "2026-05-01",
+     2.25
+    ],
+    [
+     "2026-05-15",
+     2.25
+    ],
+    [
+     "2026-06-01",
+     2.25
+    ],
+    [
+     "2026-06-15",
+     2.25
+    ],
+    [
+     "2026-07-01",
+     2.25
+    ],
+    [
+     "2026-07-15",
+     2.25
+    ],
+    [
+     "2026-09-01",
+     2.25
+    ],
+    [
+     "2026-09-15",
+     2.25
+    ],
+    [
+     "2026-10-01",
+     2.25
+    ],
+    [
+     "2026-10-15",
+     2.25
+    ],
+    [
+     "2026-10-29",
+     2.5
+    ],
+    [
+     "2026-11-19",
+     2.5
+    ]
+   ],
+   "source_name": "Bank of Canada Valet API",
+   "source_url": "https://www.bankofcanada.ca/valet/observations/V39079/json",
+   "status": "verified",
+   "last_checked": "2026-11-20",
+   "auto": true
+  },
+  "next_decision": {
+   "date": "2026-12-09",
+   "source_name": "Bank of Canada",
+   "source_url": "https://www.bankofcanada.ca/core-functions/monetary-policy/key-interest-rate/",
+   "status": "verified",
+   "last_checked": "2026-11-20",
+   "auto": true
+  },
+  "posted": {
+   "as_of": "2026-11-18",
+   "rows": [
+    {
+     "series": "V80691311",
+     "label": "Prime rate",
+     "value": 4.7
+    },
+    {
+     "series": "V80691333",
+     "label": "1-year fixed (posted)",
+     "value": 5.49
+    },
+    {
+     "series": "V80691334",
+     "label": "3-year fixed (posted)",
+     "value": 6.05
+    },
+    {
+     "series": "V80691335",
+     "label": "5-year fixed (posted)",
+     "value": 6.19
+    }
+   ],
+   "explain": "Posted rates are the big six banks' advertised rates. Most borrowers negotiate lower.",
+   "source_name": "Bank of Canada Valet API (chartered bank posted rates, weekly)",
+   "source_url": "https://www.bankofcanada.ca/valet/observations/group/chartered_bank_interest/json",
+   "status": "verified",
+   "last_checked": "2026-11-20",
+   "auto": true
+  },
+  "actual": {
+   "as_of": "2026-09-01",
+   "rows": [
+    {
+     "series": "V122667782",
+     "label": "Variable",
+     "uninsured": 3.89,
+     "insured_series": "V122667776",
+     "insured": 3.75
+    },
+    {
+     "series": "V122667784",
+     "label": "Fixed 1 to <3 yr",
+     "uninsured": 5.19,
+     "insured_series": "V122667778",
+     "insured": 4.62
+    },
+    {
+     "series": "V122667785",
+     "label": "Fixed 3 to <5 yr",
+     "uninsured": 4.2,
+     "insured_series": "V122667779",
+     "insured": 4.08
+    },
+    {
+     "series": "V122667786",
+     "label": "Fixed 5 yr+",
+     "uninsured": 4.66,
+     "insured_series": "V122667780",
+     "insured": 4.15
+    }
+   ],
+   "explain": "What new borrowers actually got: average rates on new mortgages funded by chartered banks (monthly, about two months behind).",
+   "source_name": "Bank of Canada Valet API (A4 rates on new lending, monthly)",
+   "source_url": "https://www.bankofcanada.ca/valet/observations/group/A4_RATES_MORTGAGES/json",
+   "status": "verified",
+   "last_checked": "2026-11-20",
+   "auto": true
+  }
+ },
+ "bills": {
+  "hydro": [
+   {
+    "id": "on",
+    "province": "ON",
+    "name": "Ontario (OEB Regulated Price Plan)",
+    "effective": "2026-11-01",
+    "plans": [
+     {
+      "plan": "Time-of-Use (winter)",
+      "items": [
+       {
+        "label": "Off-peak · weekdays 7pm–7am, weekends",
+        "cents": 9.1
+       },
+       {
+        "label": "Mid-peak · weekdays 11am–5pm",
+        "cents": 14.6
+       },
+       {
+        "label": "On-peak · weekdays 7–11am, 5–7pm",
+        "cents": 18.9
+       }
+      ]
+     },
+     {
+      "plan": "Ultra-Low Overnight",
+      "items": [
+       {
+        "label": "Ultra-low · every day 11pm–7am",
+        "cents": 3.7
+       },
+       {
+        "label": "Weekend off-peak",
+        "cents": 9.1
+       },
+       {
+        "label": "Mid-peak",
+        "cents": 14.6
+       },
+       {
+        "label": "On-peak · weekdays 4–9pm",
+        "cents": 37.7
+       }
+      ]
+     },
+     {
+      "plan": "Tiered (winter)",
+      "items": [
+       {
+        "label": "Tier 1 · first 1,000 kWh/month",
+        "cents": 11.2
+       },
+       {
+        "label": "Tier 2 · above 1,000 kWh",
+        "cents": 13.2
+       }
+      ]
+     }
+    ],
+    "note": "Electricity line only. Delivery, regulatory charges and HST are extra.",
+    "source_name": "Ontario Energy Board",
+    "source_url": "https://www.oeb.ca/consumer-information-and-protection/electricity-rates",
+    "status": "verified",
+    "last_checked": "2026-11-20",
+    "auto": true
+   },
+   {
+    "id": "bc",
+    "province": "BC",
+    "name": "British Columbia (BC Hydro, tiered RS 1101)",
+    "effective": "2026-04-01",
+    "plans": [
+     {
+      "plan": "Residential tiered",
+      "items": [
+       {
+        "label": "Tier 1 · first ~675 kWh per 30 days",
+        "cents": 11.87
+       },
+       {
+        "label": "Tier 2 · above threshold",
+        "cents": 14.08
+       },
+       {
+        "label": "Basic charge (per day)",
+        "cents": 23.44,
+        "unit": "¢/day"
+       }
+      ]
+     }
+    ],
+    "source_name": "BC Hydro",
+    "source_url": "https://app.bchydro.com/accounts-billing/rates-energy-use/electricity-rates/residential-rates/tiered.html",
+    "status": "verified",
+    "last_checked": "2026-11-20",
+    "auto": true
+   },
+   {
+    "id": "qc",
+    "province": "QC",
+    "name": "Quebec (Hydro-Québec Rate D)",
+    "effective": "2026-04-01",
+    "plans": [
+     {
+      "plan": "Rate D",
+      "items": [
+       {
+        "label": "First 40 kWh per day",
+        "cents": 7.065
+       },
+       {
+        "label": "Remaining kWh",
+        "cents": 11.142
+       },
+       {
+        "label": "System access charge (per day)",
+        "cents": 46.154,
+        "unit": "¢/day"
+       }
+      ]
+     }
+    ],
+    "source_name": "Hydro-Québec (Electricity Rates, April 1, 2026)",
+    "source_url": "https://www.hydroquebec.com/data/documents-donnees/pdf/electricity-rates.pdf",
+    "status": "verified",
+    "last_checked": "2026-11-20",
+    "auto": true
+   },
+   {
+    "id": "ab",
+    "province": "AB",
+    "name": "Alberta (Rate of Last Resort, energy only)",
+    "effective": "2025-01-01",
+    "plans": [
+     {
+      "plan": "Default Rate of Last Resort (energy charge only, through Dec 31, 2026)",
+      "items": [
+       {
+        "label": "EPCOR Distribution (Edmonton)",
+        "cents": 12.01
+       },
+       {
+        "label": "FortisAlberta",
+        "cents": 12.01
+       },
+       {
+        "label": "ATCO Electric",
+        "cents": 12.02
+       },
+       {
+        "label": "ENMAX Power (Calgary)",
+        "cents": 12.06
+       }
+      ]
+     }
+    ],
+    "note": "Alberta has a competitive retail market. These are the AUC-approved default Rate of Last Resort (RoLR) energy charges only, in place from Jan 1, 2025 through Dec 31, 2026. Delivery, billing and other charges are extra. Competitive retailer contracts differ.",
+    "source_name": "Alberta Utilities Consumer Advocate (default rates)",
+    "source_url": "https://ucahelps.alberta.ca/utility-choices/current-rates-and-pricing/default-rates/",
+    "status": "verified",
+    "last_checked": "2026-11-20",
+    "auto": false
+   },
+   {
+    "id": "sk",
+    "province": "SK",
+    "name": "Saskatchewan (SaskPower residential)",
+    "effective": "2026-02-01",
+    "plans": [
+     {
+      "plan": "Standard residential (E01 city / E03 rural)",
+      "items": [
+       {
+        "label": "Energy charge (all kWh)",
+        "cents": 15.476
+       },
+       {
+        "label": "Basic monthly charge",
+        "cents": 31.16,
+        "unit": "$/month"
+       }
+      ]
+     }
+    ],
+    "note": "Same energy and basic charges for city (E01) and rural (E03). Taxes and surcharges are extra. The Feb 1, 2026 increase was implemented on an interim basis pending the Saskatchewan Rate Review Panel process. Diesel (E04) communities have a higher second-block rate.",
+    "source_name": "SaskPower (Residential Rates, effective February 1, 2026)",
+    "source_url": "https://www.saskpower.com/-/media/SaskPower/Accounts-and-Services/Rates/Service-Rates/Power-Supply-Rates/Report-Rates-Residential.pdf",
+    "status": "verified",
+    "last_checked": "2026-11-20",
+    "auto": false
+   },
+   {
+    "id": "mb",
+    "province": "MB",
+    "name": "Manitoba (Manitoba Hydro residential standard)",
+    "effective": "2026-01-01",
+    "plans": [
+     {
+      "plan": "Residential standard (Tariff 2026-01)",
+      "items": [
+       {
+        "label": "Energy charge (all kWh)",
+        "cents": 9.97
+       },
+       {
+        "label": "Basic monthly charge (≤200 Amp)",
+        "cents": 9.84,
+        "unit": "$/month"
+       },
+       {
+        "label": "Basic monthly charge (>200 Amp)",
+        "cents": 19.68,
+        "unit": "$/month"
+       }
+      ]
+     }
+    ],
+    "note": "4.0% increase effective January 1, 2026, approved on an interim basis by the Public Utilities Board (Order 1/26). Seasonal and diesel-zone rates differ.",
+    "source_name": "Manitoba Hydro (residential rates)",
+    "source_url": "https://www.hydro.mb.ca/account/rates/residential/",
+    "status": "verified",
+    "last_checked": "2026-11-20",
+    "auto": false
+   },
+   {
+    "id": "nb",
+    "province": "NB",
+    "name": "New Brunswick (NB Power residential)",
+    "effective": "2026-04-14",
+    "plans": [
+     {
+      "plan": "Residential service (all kWh)",
+      "items": [
+       {
+        "label": "Energy charge (15.39¢ base + 0.45¢ variance)",
+        "cents": 15.84
+       },
+       {
+        "label": "Service charge, urban",
+        "cents": 30.82,
+        "unit": "$/month"
+       },
+       {
+        "label": "Service charge, rural or seasonal",
+        "cents": 33.82,
+        "unit": "$/month"
+       }
+      ]
+     }
+    ],
+    "note": "Total energy charge includes the variance account charge. HST is extra.",
+    "source_name": "NB Power (residential rates)",
+    "source_url": "https://www.nbpower.com/en/products-services/residential/rates",
+    "status": "verified",
+    "last_checked": "2026-11-20",
+    "auto": false
+   },
+   {
+    "id": "ns",
+    "province": "NS",
+    "name": "Nova Scotia (Nova Scotia Power standard residential)",
+    "effective": "2026-05-01",
+    "plans": [
+     {
+      "plan": "Standard residential (Domestic Service Tariff, all-in energy)",
+      "items": [
+       {
+        "label": "Energy charge (includes FAM, DSM and storm riders)",
+        "cents": 19.128
+       },
+       {
+        "label": "Base / customer charge",
+        "cents": 20.08,
+        "unit": "$/month"
+       }
+      ]
+     }
+    ],
+    "note": "All-in energy charge as published on NS Power's standard residential rates page, updated as of May 1, 2026. The May 2026 tariff book lists a base energy charge of 18.324¢/kWh before riders; riders can change. Time-of-day, time-of-use and critical-peak options exist.",
+    "source_name": "Nova Scotia Power (standard residential service rate)",
+    "source_url": "https://www.nspower.ca/your-home/residential-rates/standard-residential",
+    "status": "verified",
+    "last_checked": "2026-11-20",
+    "auto": false
+   },
+   {
+    "id": "pe",
+    "province": "PE",
+    "name": "Prince Edward Island (Maritime Electric residential)",
+    "effective": "2026-08-01",
+    "plans": [
+     {
+      "plan": "Residential urban / rural / seasonal (Rate N-28, Aug 1, 2026)",
+      "items": [
+       {
+        "label": "First 2,000 kWh per billing period",
+        "cents": 17.84
+       },
+       {
+        "label": "Balance of kWh",
+        "cents": 14.23
+       },
+       {
+        "label": "Service charge, urban",
+        "cents": 24.57,
+        "unit": "$/month"
+       },
+       {
+        "label": "Service charge, rural or seasonal",
+        "cents": 26.92,
+        "unit": "$/month"
+       }
+      ]
+     }
+    ],
+    "note": "Schedule of adjusted rates including the Energy Cost Adjustment Mechanism, effective August 1, 2026. A higher-service-charge seasonal option also exists.",
+    "source_name": "Maritime Electric (Rate Schedules N-28, effective August 1, 2026)",
+    "source_url": "https://www.maritimeelectric.com/media/q1fcy52a/602000-section-n-28-effective-august-1-2026.pdf",
+    "status": "verified",
+    "last_checked": "2026-11-20",
+    "auto": false
+   },
+   {
+    "id": "nl",
+    "province": "NL",
+    "name": "Newfoundland and Labrador (Newfoundland Power Rate #1.1)",
+    "effective": "2026-07-01",
+    "plans": [
+     {
+      "plan": "Domestic service Rate #1.1 (island of Newfoundland)",
+      "items": [
+       {
+        "label": "Energy charge (all kWh, includes municipal tax and rate stabilization)",
+        "cents": 15.587
+       },
+       {
+        "label": "Basic customer charge (≤200 Amp)",
+        "cents": 17.36,
+        "unit": "$/month"
+       },
+       {
+        "label": "Basic customer charge (>200 Amp)",
+        "cents": 22.36,
+        "unit": "$/month"
+       }
+      ]
+     }
+    ],
+    "note": "From Newfoundland Power's schedule of rates effective July 1, 2026. HST is extra. A 1.5% prompt-payment discount applies if the bill is paid within 10 days. An optional seasonal rate (#1.1S) adjusts the energy charge in winter and non-winter months. These figures are for Newfoundland Power's island service territory; Labrador is served by Newfoundland and Labrador Hydro under separate rates, which are not listed here.",
+    "source_name": "Newfoundland Power (Schedule of Rates, Rules and Regulations, effective July 1, 2026)",
+    "source_url": "https://www.newfoundlandpower.com/-/media/PDFs/Business-Services/Commercial-Rates/RateBook_July1_2026_20260612.pdf",
+    "status": "verified",
+    "last_checked": "2026-11-20",
+    "auto": false
+   },
+   {
+    "id": "yt",
+    "province": "YT",
+    "name": "Yukon (hydro non-government residential, with Riders R and J)",
+    "effective": "2026-04-01",
+    "plans": [
+     {
+      "plan": "Hydro non-government (incl. Whitehorse), rates with Rider R 14.38% and Rider J 100.23%",
+      "items": [
+       {
+        "label": "First 1,000 kWh",
+        "cents": 26.05
+       },
+       {
+        "label": "1,001 to 2,500 kWh",
+        "cents": 27.51
+       },
+       {
+        "label": "Above 2,500 kWh",
+        "cents": 30.02
+       },
+       {
+        "label": "Customer charge",
+        "cents": 31.44,
+        "unit": "$/month"
+       }
+      ]
+     }
+    ],
+    "note": "All-in figures from Yukon Energy's official base-rate cross-reference including ATCO Electric Yukon Rider R (14.38%, since Sept 1, 2024) and Yukon Energy Rider J (100.23%, effective April 1, 2026). A fuel rider (Rider F) or other riders may also appear on a bill. Old Crow and diesel communities have different third-block rates. Government residential rates differ.",
+    "source_name": "Yukon Energy (base rates with Riders R and J, effective April 1, 2026)",
+    "source_url": "https://yukonenergy.ca/media/site_documents/Base_Rates_with_R_and_J_Cross-Reference_effective_April_1__2026.pdf",
+    "status": "verified",
+    "last_checked": "2026-11-20",
+    "auto": false
+   },
+   {
+    "id": "nt",
+    "province": "NT",
+    "name": "Northwest Territories (NTPC residential, by community group)",
+    "effective": "2026-09-01",
+    "plans": [
+     {
+      "plan": "Thermal-zone communities (actual energy charge)",
+      "items": [
+       {
+        "label": "Energy charge (all kWh, actual)",
+        "cents": 88.96
+       },
+       {
+        "label": "First 1,000 kWh after GNWT subsidy (your cost)",
+        "cents": 36.5
+       },
+       {
+        "label": "Service fee",
+        "cents": 18.0,
+        "unit": "$/month"
+       }
+      ]
+     },
+     {
+      "plan": "Norman Wells (actual energy charge)",
+      "items": [
+       {
+        "label": "Energy charge (all kWh, actual)",
+        "cents": 71.3
+       },
+       {
+        "label": "First 1,000 kWh after GNWT subsidy (your cost)",
+        "cents": 36.5
+       },
+       {
+        "label": "Service fee",
+        "cents": 18.0,
+        "unit": "$/month"
+       }
+      ]
+     },
+     {
+      "plan": "Behchokǫ̀ / Dettah (actual energy charge)",
+      "items": [
+       {
+        "label": "Energy charge (all kWh, actual)",
+        "cents": 39.68
+       },
+       {
+        "label": "First 1,000 kWh after GNWT subsidy (your cost)",
+        "cents": 36.5
+       },
+       {
+        "label": "Service fee",
+        "cents": 18.0,
+        "unit": "$/month"
+       }
+      ]
+     },
+     {
+      "plan": "Fort Resolution / Fort Smith / Hay River",
+      "items": [
+       {
+        "label": "Energy charge (all kWh)",
+        "cents": 32.42
+       },
+       {
+        "label": "Service fee",
+        "cents": 18.0,
+        "unit": "$/month"
+       }
+      ]
+     }
+    ],
+    "note": "Rates effective September 1, 2026, from NTPC's residential electrical rates page. Additional riders also apply and differ by community (NWT Stabilization, GRA Shortfall, Sunk Cost Deferral, and the GNWT Territorial Power Support Program / cost-of-living subsidy on the first 1,000 kWh). If you use more than 1,000 kWh per month between September 1 and March 31, the higher unsubsidized rate applies to the extra use. Yellowknife retail service is provided by Naka Power, not these NTPC residential tables, so it is not listed here.",
+    "source_name": "Northwest Territories Power Corporation (residential electrical rates)",
+    "source_url": "https://www.ntpc.com/customer-service/residential-service/residential-electrical-rates",
+    "status": "verified",
+    "last_checked": "2026-11-20",
+    "auto": false
+   },
+   {
+    "id": "nu",
+    "province": "NU",
+    "name": "Nunavut (Qulliq Energy, non-government residential)",
+    "effective": "2025-04-01",
+    "plans": [
+     {
+      "plan": "Non-government residential (domestic)",
+      "items": [
+       {
+        "label": "Energy charge (full cost)",
+        "cents": 74.94
+       },
+       {
+        "label": "Monthly service charge (covered by NESP)",
+        "cents": 36.0,
+        "unit": "$/month"
+       }
+      ]
+     }
+    ],
+    "note": "74.94¢/kWh is the non-government residential rate on QEC's customer-rates page (checked 2026-11-20). That page still carried an 'effective October 1, 2023' label, but the same 74.94¢ figure and a $36 monthly service charge (covered by the Nunavut Electricity Subsidy Program so the customer is not billed for it) were set as interim rates effective April 1, 2025. A subsidized block of 700 kWh (Apr–Sep) or 1,000 kWh (Oct–Mar) per 30 days applies; use above the threshold is billed at the full rate. A Fuel Stabilization Rate rider may also apply; QEC filed a March 2026 FSR application, and the in-force rider amount was not confirmed on the rates page.",
+    "source_name": "Qulliq Energy Corporation (customer rates; April 1, 2025 interim rates announcement)",
+    "source_url": "https://www.qec.nu.ca/customer-care/accounts-and-billing/customer-rates",
+    "status": "verified",
+    "last_checked": "2026-11-20",
+    "auto": false
+   }
+  ],
+  "hydro_missing": [],
+  "wireless": {
+   "study": "ISED price comparison study, 2025 edition (published May 7, 2026)",
+   "rows": [
+    {
+     "level": "Talk & text (450 min, 300 texts)",
+     "avg": 37.28,
+     "min": 8.66
+    },
+    {
+     "level": "Unlimited talk + 5 GB+",
+     "avg": 70.63,
+     "min": 30.45
+    },
+    {
+     "level": "Unlimited talk + 20 GB+",
+     "avg": 73.51,
+     "min": 32.77
+    },
+    {
+     "level": "Unlimited talk + 50 GB+",
+     "avg": 75.97,
+     "min": 38.42
+    },
+    {
+     "level": "Unlimited talk + 100 GB+",
+     "avg": 87.87,
+     "min": 50.85
+    }
+   ],
+   "source_name": "Innovation, Science and Economic Development Canada",
+   "source_url": "https://ised-isde.canada.ca/site/spectrum-management-telecommunications/sites/default/files/documents/2025%20ISED%20Telcom%20Pricing%20Study-English.pdf",
+   "status": "verified",
+   "last_checked": "2026-11-20",
+   "auto": false,
+   "note": "Weighted national averages before tax, fall 2025 sampling. Prices change often, so check with providers."
+  },
+  "internet": {
+   "study": "ISED price comparison study, 2025 edition (published May 7, 2026)",
+   "rows": [
+    {
+     "level": "1–15 Mbps",
+     "avg": 41.43,
+     "min": 30.92
+    },
+    {
+     "level": "16–49 Mbps",
+     "avg": 59.75,
+     "min": 36.7
+    },
+    {
+     "level": "50+ Mbps",
+     "avg": 79.04,
+     "min": 43.0
+    },
+    {
+     "level": "100+ Mbps",
+     "avg": 83.65,
+     "min": 49.38
+    },
+    {
+     "level": "250+ Mbps",
+     "avg": 93.03,
+     "min": 52.45
+    },
+    {
+     "level": "500+ Mbps",
+     "avg": 99.64,
+     "min": 52.45
+    },
+    {
+     "level": "900+ Mbps",
+     "avg": 108.4,
+     "min": 52.45
+    }
+   ],
+   "source_name": "Innovation, Science and Economic Development Canada",
+   "source_url": "https://ised-isde.canada.ca/site/spectrum-management-telecommunications/sites/default/files/documents/2025%20ISED%20Telcom%20Pricing%20Study-English.pdf",
+   "status": "verified",
+   "last_checked": "2026-11-20",
+   "auto": false,
+   "note": "Weighted national averages before tax, fall 2025 sampling."
+  }
+ }
+}
