@@ -11,7 +11,7 @@
   --pink:#FF5CAA; --cyan:#2FB8FF; --violet:#7C5CFF;
   --grad:linear-gradient(135deg,#7C5CFF 0%,#4F6BFF 52%,#2FB8FF 100%);
   --hero:radial-gradient(120% 90% at 0% 0%,rgba(124,92,255,.55) 0%,transparent 55%),radial-gradient(90% 80% at 100% 10%,rgba(47,184,255,.42) 0%,transparent 60%),radial-gradient(80% 90% at 70% 120%,rgba(255,92,170,.30) 0%,transparent 60%),#11142A;
-  --shadow:0 1px 0 rgba(255,255,255,.05) inset,0 20px 40px -20px rgba(0,0,0,.6);
+  --shadow:0 1px 0 rgba(255,255,255,.05) inset,0 4px 12px -8px rgba(0,0,0,.45);
   --tabbar:rgba(12,15,28,.72); --sheet:#0E1222; --scrim:rgba(2,4,10,.62);
   --r-xl:28px; --r-lg:22px; --r-md:16px; --r-sm:12px;
   --ease:cubic-bezier(.2,.8,.2,1); --spring:cubic-bezier(.32,1.25,.4,1);
@@ -24,7 +24,7 @@
   --accent-soft:rgba(124,92,255,.10); --accent-text:#5B3DF0; --green:#086B4A; --green-soft:rgba(18,168,119,.10); --amber:#8F5600; --amber-soft:rgba(217,138,11,.11);
   --red:#D22A4E; --red-soft:rgba(229,56,90,.09); --blue:#2368C4; --blue-soft:rgba(47,127,224,.10);
   --hero:radial-gradient(120% 90% at 0% 0%,rgba(124,92,255,.95) 0%,transparent 60%),radial-gradient(90% 80% at 100% 10%,rgba(47,184,255,.85) 0%,transparent 60%),radial-gradient(80% 90% at 70% 120%,rgba(255,92,170,.55) 0%,transparent 60%),#5B4BFF;
-  --shadow:0 1px 2px rgba(16,20,45,.04),0 12px 32px -16px rgba(16,20,45,.18);
+  --shadow:0 1px 2px rgba(16,20,45,.04),0 4px 12px -8px rgba(16,20,45,.12);
   --tabbar:rgba(255,255,255,.80); --sheet:#FFFFFF; --scrim:rgba(14,17,36,.35);
   color-scheme:light;
 }
@@ -303,14 +303,14 @@ footer .cols{display:flex;flex-wrap:wrap;gap:8px 18px;margin:10px 0}
 
 
 /* bubble orbs — canvas sits behind the page; atmosphere glow on body::before stays */
-.mt-orbs{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:0}
+.mt-orbs{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:0;contain:strict;will-change:transform;transform:translateZ(0);backface-visibility:hidden}
 .mt-orbs.is-on{opacity:.5}
 :root[data-theme="light"] .mt-orbs.is-on{opacity:.4}
 
 /* Dates sub-nav (Payments / Deadlines / Taxes share one tab) */
 .subnav{margin-top:14px}
 @media (min-width:900px) and (pointer:fine){.subnav{display:none}}
-.subnav .chip{text-decoration:none;-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px)}
+.subnav .chip{text-decoration:none;-webkit-backdrop-filter:none;backdrop-filter:none;background:var(--surface-solid)}
 
 /* ===== phone-first app pass (28 Nov 2026) ===== */
 html{-webkit-text-size-adjust:100%;text-size-adjust:100%;overscroll-behavior-y:none}
@@ -343,7 +343,7 @@ footer{font-size:14px}
 footer .cols{gap:0 18px}
 footer a{display:inline-flex;align-items:center;min-height:44px}
 /* cards sit clearly above the orbs */
-.card,.row,.stat,.cmp-row,details,.promo,.field{background:color-mix(in srgb,var(--surface-solid) 88%,transparent);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px)}
+.card,.row,.stat,.cmp-row,details,.promo,.field{background:var(--surface-solid);-webkit-backdrop-filter:none;backdrop-filter:none}
 :root[data-theme="light"] .card,:root[data-theme="light"] .row{background:color-mix(in srgb,#fff 93%,transparent)}
 .lede,.eyebrow,.page-head h1,h2.sec{text-shadow:0 1px 14px color-mix(in srgb,var(--bg) 85%,transparent)}
 /* touch devices always get the phone layout, even if the browser reports a wide window */
@@ -359,3 +359,11 @@ main p{font-size:15px}
 .rates-note,.cmp-note{font-size:14px}
 .cmp-fig span,.cmp-fig b,.cmp-fig small,.card .s,main th,main td.n,.hero>div:not([class]){font-size:13px}
 .cmp-fig span{font-size:13px}
+
+/* ===== scroll performance (v28c) ===== */
+.topbar{-webkit-backdrop-filter:none;backdrop-filter:none;background:var(--bg)}
+.tabbar{-webkit-backdrop-filter:none;backdrop-filter:none;background:color-mix(in srgb,var(--bg) 94%, #1a2040);box-shadow:0 0 0 1px var(--line),0 8px 20px -12px rgba(0,0,0,.5)}
+:root[data-theme="light"] .tabbar{background:color-mix(in srgb,#fff 94%, var(--bg));box-shadow:0 0 0 1px var(--line),0 8px 18px -12px rgba(16,20,45,.18)}
+.hero{box-shadow:0 10px 24px -18px rgba(80,60,255,.55)}
+.card{box-shadow:var(--shadow)}
+.tabbar,.topbar,.mt-orbs{transform:translateZ(0)}

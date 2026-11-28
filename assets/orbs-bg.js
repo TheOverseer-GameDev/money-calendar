@@ -763,17 +763,28 @@
 
   function strokeRim(ctx, o) {
     var r = S.drawing ? o.rr : o.r;
+    var light = S.light;
+    ctx.lineJoin = "round";
+    ctx.lineCap = "round";
+    /* Soft fade (same deformed path) so the edge blends into the interior, not a hard ring. */
+    ctx.beginPath();
+    pathAt(ctx, o, 1);
+    var fade = ctx.createLinearGradient(-r, -r, r, r);
+    fade.addColorStop(0, rgba(o.color, light ? 0.12 : 0.16));
+    fade.addColorStop(0.45, "rgba(255,255,255," + (light ? 0.05 : 0.08) + ")");
+    fade.addColorStop(1, rgba(o.color, light ? 0.07 : 0.10));
+    ctx.strokeStyle = fade;
+    ctx.lineWidth = Math.max(1.0, r * 0.032);
+    ctx.stroke();
+    /* Thin lit rim: about one-third the previous width, much lower contrast. */
     ctx.beginPath();
     pathAt(ctx, o, 1);
     var rim = ctx.createLinearGradient(-r, -r, r, r);
-    rim.addColorStop(0, "rgba(255,255,255," + (S.light ? 0.92 : 0.96) + ")");
-    rim.addColorStop(0.18, "rgba(230,236,255,0.88)");
-    rim.addColorStop(0.42, rgba(o.color, (S.light ? 0.75 : 0.95)));
-    rim.addColorStop(0.74, "rgba(18,14,48," + (S.light ? 0.14 : 0.38) + ")");
-    rim.addColorStop(1, "rgba(47,184,255,0.55)");
+    rim.addColorStop(0, "rgba(255,255,255," + (light ? 0.14 : 0.18) + ")");
+    rim.addColorStop(0.4, rgba(o.color, light ? 0.14 : 0.18));
+    rim.addColorStop(1, rgba(o.color, light ? 0.05 : 0.08));
     ctx.strokeStyle = rim;
-    ctx.lineWidth = Math.max(2, r * 0.055);
-    ctx.lineJoin = "round";
+    ctx.lineWidth = Math.max(0.5, r * 0.018);
     ctx.stroke();
   }
 
@@ -1002,6 +1013,9 @@
     c.id = "mt-orbs";
     c.className = "mt-orbs";
     c.setAttribute("aria-hidden", "true");
+    c.style.willChange = "transform";
+    c.style.contain = "strict";
+    c.style.transform = "translateZ(0)";
     document.body.insertBefore(c, document.body.firstChild);
     bind(c);
     var reduced = false;
@@ -1013,6 +1027,21 @@
     go();
     document.addEventListener("visibilitychange", go);
     root.addEventListener("resize", resize, { passive: true });
+    // Mid-range Android: don't redraw the canvas during a fling.
+    var scrollTimer = 0, scrollPaused = false;
+    function onScrollIdle() {
+      scrollPaused = false;
+      scrollTimer = 0;
+      if (!document.hidden) go();
+    }
+    function onScroll() {
+      if (!scrollPaused) { scrollPaused = true; pause(true); }
+      if (scrollTimer) clearTimeout(scrollTimer);
+      scrollTimer = setTimeout(onScrollIdle, 140);
+    }
+    root.addEventListener("scroll", onScroll, { passive: true, capture: true });
+    root.addEventListener("touchmove", onScroll, { passive: true, capture: true });
+    root.addEventListener("wheel", onScroll, { passive: true, capture: true });
     watchTheme(function () { sizeCanvas(); if (!S.running) { copyPrev(); applyRender(1); drawFrame(); } });
     if (root.matchMedia) {
       try {
